@@ -1,0 +1,493 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Báo cáo GitHub Trending &amp; Nghiên cứu Kiến trúc Phần mềm — 10/12/2026</title>
+<style>
+/*
+ * Tier 3 · Utilitarian / Deep Research Editorial HTML+SVG
+ * 0 cards · border-radius: 0px · max 1 Cool Mineral Ice band (#EBF2F7) · max 3 open tables
+ */
+:root {
+  --paper: #FFFFFF;
+  --band: #EBF2F7;
+  --ink: #0C1824;
+  --ink2: #1E2E3E;
+  --mute: #3B4C5E;
+  --hair: #C6D4E1;
+  --accent: #047857;
+  --accent-text: #065F46;
+  --accent-2: #C2410C;
+  --accent-2-text: #9A3412;
+}
+*, *::before, *::after { box-sizing: border-box; }
+html { font-size: 16px; -webkit-font-smoothing: antialiased; }
+body {
+  margin: 0;
+  background: var(--paper);
+  color: var(--ink);
+  font-family: 'Space Grotesk', 'Segoe UI', system-ui, -apple-system, BlinkMacSystemFont, sans-serif;
+  line-height: 1.65;
+  overflow-x: hidden;
+}
+.page { padding: 64px clamp(24px, 10.4vw, 112px) 96px; }
+.sec { margin-top: 66px; }
+h1 {
+  margin: 0;
+  font-size: clamp(2.1rem, 3.8vw, 3.1rem);
+  font-weight: 700;
+  line-height: 1.13;
+  letter-spacing: -0.025em;
+  color: var(--ink);
+  text-wrap: balance;
+  max-width: 28ch;
+}
+.deck {
+  margin: 18px 0 0;
+  font-size: 1.0625rem;
+  line-height: 1.6;
+  color: var(--ink2);
+  max-width: 70ch;
+}
+.hero-bar {
+  display: grid;
+  grid-template-columns: minmax(0, 7fr) minmax(0, 5fr);
+  gap: 24px 48px;
+  margin-top: 32px;
+  padding-top: 24px;
+  border-top: 2px solid var(--ink);
+  align-items: start;
+}
+.hero-metric {
+  border-left: 2px solid var(--accent);
+  padding-left: 20px;
+}
+.big-num {
+  margin: 0 0 6px;
+  font-family: 'JetBrains Mono', 'Cascadia Mono', Consolas, monospace;
+  font-size: clamp(1.85rem, 3vw, 2.5rem);
+  font-weight: 500;
+  line-height: 1.05;
+  color: var(--accent-text);
+  white-space: nowrap;
+}
+.metric-note {
+  margin: 0;
+  font-size: 0.9rem;
+  color: var(--mute);
+  line-height: 1.5;
+}
+h2 {
+  margin: 0 0 18px;
+  font-size: clamp(1.45rem, 2.3vw, 1.85rem);
+  font-weight: 700;
+  line-height: 1.24;
+  letter-spacing: -0.02em;
+  color: var(--ink);
+  text-wrap: balance;
+}
+h3 {
+  margin: 0 0 10px;
+  font-size: 1.125rem;
+  font-weight: 700;
+  line-height: 1.35;
+  color: var(--ink);
+}
+p { margin: 0 0 16px; font-size: 1rem; color: var(--ink2); }
+.measure { max-width: 68ch; }
+a {
+  color: var(--accent-text);
+  text-decoration: underline;
+  text-decoration-thickness: 1px;
+  text-underline-offset: 3px;
+  font-weight: 500;
+}
+a:hover { color: var(--ink); }
+code { font-family: 'JetBrains Mono', 'Cascadia Mono', Consolas, monospace; font-size: 0.85em; }
+.band-ice {
+  margin-left: calc(-1 * clamp(24px, 10.4vw, 112px));
+  margin-right: calc(-1 * clamp(24px, 10.4vw, 112px));
+  padding: 64px clamp(24px, 10.4vw, 112px);
+  background: var(--band);
+  border-top: 1px solid var(--hair);
+  border-bottom: 1px solid var(--hair);
+}
+.grid-2 {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 28px 40px;
+  margin-top: 24px;
+}
+.col-rule { border-top: 1px solid var(--ink); padding-top: 16px; }
+figure { margin: 28px 0 32px; padding: 0; }
+.fig-title {
+  font-size: 1.125rem;
+  font-weight: 700;
+  color: var(--ink);
+  margin: 0 0 12px;
+  line-height: 1.35;
+}
+figcaption { margin-top: 10px; font-size: 0.8125rem; color: var(--mute); line-height: 1.5; }
+svg.chart { display: block; width: 100%; height: auto; }
+.table-scroll { width: 100%; overflow-x: auto; margin-top: 18px; }
+table { width: 100%; border-collapse: collapse; font-size: 0.9375rem; }
+thead th {
+  font-family: 'JetBrains Mono', 'Cascadia Mono', Consolas, monospace;
+  font-size: 0.75rem;
+  font-weight: 500;
+  text-align: left;
+  color: var(--mute);
+  padding: 10px 14px 10px 0;
+  border-bottom: 2px solid var(--ink);
+  vertical-align: bottom;
+}
+tbody td {
+  padding: 13px 14px 13px 0;
+  border-bottom: 1px solid var(--hair);
+  vertical-align: top;
+  color: var(--ink2);
+}
+tbody tr:last-child td { border-bottom: 1px solid var(--ink); }
+.num-cell {
+  font-family: 'JetBrains Mono', 'Cascadia Mono', Consolas, monospace;
+  font-size: 0.8125rem;
+  white-space: nowrap;
+  color: var(--ink);
+  font-weight: 500;
+}
+.repo-name { font-weight: 600; white-space: nowrap; }
+blockquote.pull {
+  margin: 40px 0;
+  padding: 16px 0 16px 28px;
+  border-left: 3px solid var(--accent-2);
+  font-family: 'Lora', Georgia, 'Times New Roman', serif;
+  font-style: italic;
+  font-weight: 400;
+  font-size: clamp(1.4rem, 2.4vw, 2.0rem);
+  line-height: 1.38;
+  color: var(--ink);
+  max-width: 40ch;
+}
+ol.sources { margin: 16px 0 0; padding-left: 22px; columns: 2; column-gap: 40px; }
+ol.sources li { margin-bottom: 10px; font-size: 0.875rem; color: var(--mute); break-inside: avoid; }
+@media (max-width: 860px) {
+  .hero-bar, .grid-2 { grid-template-columns: 1fr; }
+  .hero-metric {
+    border-left: none;
+    border-top: 2px solid var(--accent);
+    padding-left: 0;
+    padding-top: 16px;
+  }
+  ol.sources { columns: 1; }
+}
+
+</style>
+</head>
+<body>
+<main class="page">
+
+  <header>
+    <h1>Làn sóng Agent-Native Rust, B-Rep CAD không GUI và chuẩn hoá báo cáo kiểm chứng trên GitHub</h1>
+    <p class="deck">
+      Báo cáo dữ liệu thực thu thập lúc <code>2026-12-10T01:01:10+00:00</code> (<code>10/12/2026</code>): tổng hợp GitHub Trending ngày/tuần/tháng, nhóm tăng sao đột biến 24–72h và đối chiếu chuyên sâu các công cụ AEC, OCR, xuất bản tài liệu cùng bộ lọc an ninh nguồn mở.
+    </p>
+
+    <div class="hero-bar">
+      <div>
+        <p style="margin:0; font-size:0.95rem;">
+          <strong>Điểm nhấn công nghệ:</strong> Tâm điểm tuần này dịch chuyển rõ rệt sang viết lại các công cụ nặng (Blender headless, Ghidra, Pandoc) bằng <strong>Rust gọn nhẹ</strong> kèm giao diện MCP nguyên bản và giao dịch hoàn tác được. Song hành là xu hướng dẫn đầu bảng ngày của <code>magnitudedev/magnitude</code> (+1.598 ★ hôm nay) và chuẩn Generative UI tiết kiệm 67% token từ <a href="https://github.com/thesysdev/openui" target="_blank" rel="noopener noreferrer">thesysdev/openui</a>.
+        </p>
+      </div>
+      <div class="hero-metric">
+        <p class="big-num">+2.187,7 ★/ngày</p>
+        <p class="metric-note">
+          Đà tăng trưởng của <a href="https://github.com/wrong-nebula/sculta" target="_blank" rel="noopener noreferrer">wrong-nebula/sculta</a> (15.940 ★ tổng) — engine 3D B-Rep &amp; CSG thuần Rust ~1,7 MB thay thế headless Blender cho AI agent.
+        </p>
+      </div>
+    </div>
+  </header>
+
+  <section class="sec">
+    <h2>Tốc độ bứt phá nhóm dự án mới (Breakout 24h–7d) đã lọc nhiễu star-bot</h2>
+    <p class="measure">
+      Biểu đồ dưới đây tổng hợp các dự án mới có tốc độ tăng sao cao nhất trong cửa sổ 24 giờ đến 7 ngày sau khi loại bỏ các kho mã nguồn có dấu hiệu bơm sao ảo (tỷ lệ fork/star bất thường dưới 2,5%).
+    </p>
+
+    <figure>
+      <p class="fig-title">Nhóm công cụ hạ tầng 3D/Systems và Agent-Native dẫn đầu tốc độ tăng sao thực chất</p>
+<svg class="chart" viewBox="0 0 680 394" role="img" aria-label="Biểu đồ tốc độ tăng sao hàng ngày của các dự án bứt phá">
+  <line x1="215" y1="22" x2="215" y2="340" stroke="#C6D4E1" stroke-width="1"/>
+  <line x1="343" y1="22" x2="343" y2="340" stroke="#C6D4E1" stroke-width="1" stroke-dasharray="3 3"/>
+  <line x1="472" y1="22" x2="472" y2="340" stroke="#C6D4E1" stroke-width="1" stroke-dasharray="3 3"/>
+  <line x1="600" y1="22" x2="600" y2="340" stroke="#C6D4E1" stroke-width="1" stroke-dasharray="3 3"/>
+  <text x="203" y="55" text-anchor="end" font-family="Space Grotesk, Segoe UI, system-ui, sans-serif" font-size="13.5" font-weight="600" fill="#0C1824">larpcity/larp</text>
+  <rect x="215" y="36" width="341" height="28" fill="#047857"/>
+  <text x="566" y="55" font-family="JetBrains Mono, Cascadia Mono, Consolas, monospace" font-size="13" font-weight="500" fill="#065F46">+3.097,4</text>
+  <text x="203" y="107" text-anchor="end" font-family="Space Grotesk, Segoe UI, system-ui, sans-serif" font-size="13.5" font-weight="600" fill="#0C1824">tiann/iDroid</text>
+  <rect x="215" y="88" width="323" height="28" fill="#C2410C"/>
+  <text x="548" y="107" font-family="JetBrains Mono, Cascadia Mono, Consolas, monospace" font-size="13" font-weight="500" fill="#9A3412">+2.932,5</text>
+  <text x="203" y="159" text-anchor="end" font-family="Space Grotesk, Segoe UI, system-ui, sans-serif" font-size="13.5" font-weight="600" fill="#0C1824">RitOnchain/awesome-claude-trading</text>
+  <rect x="215" y="140" width="254" height="28" fill="#047857"/>
+  <text x="479" y="159" font-family="JetBrains Mono, Cascadia Mono, Consolas, monospace" font-size="13" font-weight="500" fill="#065F46">+2.306,9</text>
+  <text x="203" y="211" text-anchor="end" font-family="Space Grotesk, Segoe UI, system-ui, sans-serif" font-size="13.5" font-weight="600" fill="#0C1824">wrong-nebula/sculta</text>
+  <rect x="215" y="192" width="241" height="28" fill="#047857"/>
+  <text x="466" y="211" font-family="JetBrains Mono, Cascadia Mono, Consolas, monospace" font-size="13" font-weight="500" fill="#065F46">+2.187,7</text>
+  <text x="203" y="263" text-anchor="end" font-family="Space Grotesk, Segoe UI, system-ui, sans-serif" font-size="13.5" font-weight="600" fill="#0C1824">HKUDS/Game-Anything</text>
+  <rect x="215" y="244" width="136" height="28" fill="#047857"/>
+  <text x="361" y="263" font-family="JetBrains Mono, Cascadia Mono, Consolas, monospace" font-size="13" font-weight="500" fill="#065F46">+1.233,1</text>
+  <text x="203" y="315" text-anchor="end" font-family="Space Grotesk, Segoe UI, system-ui, sans-serif" font-size="13.5" font-weight="600" fill="#0C1824">BladesmithNote/DolphinPro</text>
+  <rect x="215" y="296" width="131" height="28" fill="#047857"/>
+  <text x="356" y="315" font-family="JetBrains Mono, Cascadia Mono, Consolas, monospace" font-size="13" font-weight="500" fill="#065F46">+1.190,0</text>
+  <text x="215" y="362" text-anchor="middle" font-family="JetBrains Mono, Cascadia Mono, Consolas, monospace" font-size="12.5" fill="#3B4C5E">0</text>
+  <text x="343" y="362" text-anchor="middle" font-family="JetBrains Mono, Cascadia Mono, Consolas, monospace" font-size="12.5" fill="#3B4C5E">1.167</text>
+  <text x="472" y="362" text-anchor="middle" font-family="JetBrains Mono, Cascadia Mono, Consolas, monospace" font-size="12.5" fill="#3B4C5E">2.333</text>
+  <text x="600" y="362" text-anchor="middle" font-family="JetBrains Mono, Cascadia Mono, Consolas, monospace" font-size="12.5" fill="#3B4C5E">3.500</text>
+  <text x="407" y="384" text-anchor="middle" font-family="Space Grotesk, Segoe UI, system-ui, sans-serif" font-size="12" fill="#3B4C5E">Tốc độ nhận sao trung bình (★/ngày) — thu thập 10/12/2026 (Xanh: AI/Agent · Cam: Hệ thống/CAD/Tools)</text>
+</svg>
+      <figcaption>Dữ liệu snapshot GitHub API thực tế (<code>2026-12-10T01:01:10+00:00</code>).</figcaption>
+    </figure>
+
+    <div class="table-scroll">
+      <table>
+        <thead>
+          <tr>
+            <th>Repository</th>
+            <th>Ngôn ngữ &amp; Giấy phép</th>
+            <th>Tổng sao &amp; Tốc độ</th>
+            <th>Giá trị kỹ thuật cốt lõi</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td class="repo-name"><a href="https://github.com/larpcity/larp" target="_blank" rel="noopener noreferrer">larpcity/larp</a></td>
+            <td>HLSL · <code>GPL-3.0</code></td>
+            <td class="num-cell">14.179 ★ (+3.097,4/ngày)</td>
+            <td>larp (CNF Build) - GPL-3.0-or-later Xbox Series to Windows D3D12 compatibility layer source (commit 1c2a608). No game files, code, or assets.</td>
+          </tr>
+          <tr>
+            <td class="repo-name"><a href="https://github.com/tiann/iDroid" target="_blank" rel="noopener noreferrer">tiann/iDroid</a></td>
+            <td>C++ · <code>GPL-3.0</code></td>
+            <td class="num-cell">1.483 ★ (+2.932,5/ngày)</td>
+            <td>—</td>
+          </tr>
+          <tr>
+            <td class="repo-name"><a href="https://github.com/RitOnchain/awesome-claude-trading" target="_blank" rel="noopener noreferrer">RitOnchain/awesome-claude-trading</a></td>
+            <td>Python · <code>NOASSERTION</code></td>
+            <td class="num-cell">3.666 ★ (+2.306,9/ngày)</td>
+            <td>Curated list of awesome Claude trading resources.</td>
+          </tr>
+          <tr>
+            <td class="repo-name"><a href="https://github.com/wrong-nebula/sculta" target="_blank" rel="noopener noreferrer">wrong-nebula/sculta</a></td>
+            <td>Rust · <code>GPL-3.0</code></td>
+            <td class="num-cell">15.940 ★ (+2.187,7/ngày)</td>
+            <td>A 1.2 MB pure-Rust 3D modeling engine for AI agents, an independent alternative to headless Blender: B-rep modeling, CLI, and MCP server</td>
+          </tr>
+          <tr>
+            <td class="repo-name"><a href="https://github.com/HKUDS/Game-Anything" target="_blank" rel="noopener noreferrer">HKUDS/Game-Anything</a></td>
+            <td>JavaScript · <code>MIT</code></td>
+            <td class="num-cell">4.717 ★ (+1.233,1/ngày)</td>
+            <td>Game-Anything: Play Games. Learn Anything</td>
+          </tr>
+          <tr>
+            <td class="repo-name"><a href="https://github.com/BladesmithNote/DolphinPro" target="_blank" rel="noopener noreferrer">BladesmithNote/DolphinPro</a></td>
+            <td>Unknown · <code>GPL-2.0</code></td>
+            <td class="num-cell">595 ★ (+1.190,0/ngày)</td>
+            <td>Unofficial enhanced Windows build of Dolphin Emulator for GameCube and Wii, with performance tweaks, an installer and a portable package.</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+  </section>
+
+  <section class="sec">
+    <h2>Xu hướng Tuần &amp; Kiến trúc Đa tác tử – Hạ tầng AI Cục bộ</h2>
+    <div class="grid-2">
+      <div class="col-rule">
+        <h3>Từ Prompt tự do sang Hợp đồng &amp; Bằng chứng (<a href="https://github.com/obra/superpowers" target="_blank" rel="noopener noreferrer">superpowers</a>, <a href="https://github.com/mocasus/unprompted" target="_blank" rel="noopener noreferrer">unprompted</a>)</h3>
+        <p>
+          Thay vì cho coding agent tự do sinh mã rồi báo xong cảm tính, các framework mới ép tách bạch kiểm tra tự động và kiểm chứng bằng chứng (<code>UNVERIFIED → INCOMPLETE</code>), đồng thời gom đa bước qua giao dịch có rollback như <a href="https://github.com/pingdotgg/t3code" target="_blank" rel="noopener noreferrer">pingdotgg/t3code</a>.
+        </p>
+      </div>
+      <div class="col-rule">
+        <h3>Suy luận cục bộ trên phần cứng phổ thông (<a href="https://github.com/Niko1221/Strata" target="_blank" rel="noopener noreferrer">Strata</a>, <a href="https://github.com/magnitudedev/magnitude" target="_blank" rel="noopener noreferrer">Magnitude</a>, <a href="https://github.com/MiniMax-AI/MFlashKV" target="_blank" rel="noopener noreferrer">MFlashKV</a>)</h3>
+        <p>
+          <code>Strata</code> đóng gói mô hình theo các nấc VRAM từ 11,49 GB trở lên (đòi GPU &ge; 12 GiB VRAM — <strong>không chạy vừa VRAM trên card RTX 2050 4 GB của máy hiện tại</strong>), <code>Magnitude</code> stream chuyên gia MoE qua GPU–RAM–SSD, còn <code>MFlashKV</code> cho phép kernel CUDA/Ascend đọc ghi thẳng block 4 KiB NVMe qua RoCEv2/UDMA bỏ qua tầng filesystem.
+        </p>
+      </div>
+    </div>
+
+    <figure>
+      <p class="fig-title">Nhóm dẫn đầu GitHub Trending Theo Tuần (số sao tăng trong 7 ngày)</p>
+<svg class="chart" viewBox="0 0 680 394" role="img" aria-label="Biểu đồ số sao tăng trong tuần của nhóm dẫn đầu GitHub Trending">
+  <line x1="215" y1="22" x2="215" y2="340" stroke="#C6D4E1" stroke-width="1"/>
+  <line x1="343" y1="22" x2="343" y2="340" stroke="#C6D4E1" stroke-width="1" stroke-dasharray="3 3"/>
+  <line x1="472" y1="22" x2="472" y2="340" stroke="#C6D4E1" stroke-width="1" stroke-dasharray="3 3"/>
+  <line x1="600" y1="22" x2="600" y2="340" stroke="#C6D4E1" stroke-width="1" stroke-dasharray="3 3"/>
+  <text x="203" y="55" text-anchor="end" font-family="Space Grotesk, Segoe UI, system-ui, sans-serif" font-size="13.5" font-weight="600" fill="#0C1824">stablyai/orca</text>
+  <rect x="215" y="36" width="384" height="28" fill="#047857"/>
+  <text x="609" y="55" font-family="JetBrains Mono, Cascadia Mono, Consolas, monospace" font-size="13" font-weight="500" fill="#065F46">+17.969</text>
+  <text x="203" y="107" text-anchor="end" font-family="Space Grotesk, Segoe UI, system-ui, sans-serif" font-size="13.5" font-weight="600" fill="#0C1824">Niko1221/Strata</text>
+  <rect x="215" y="88" width="184" height="28" fill="#047857"/>
+  <text x="409" y="107" font-family="JetBrains Mono, Cascadia Mono, Consolas, monospace" font-size="13" font-weight="500" fill="#065F46">+8.593</text>
+  <text x="203" y="159" text-anchor="end" font-family="Space Grotesk, Segoe UI, system-ui, sans-serif" font-size="13.5" font-weight="600" fill="#0C1824">VoltAgent/awesome-design-md</text>
+  <rect x="215" y="140" width="157" height="28" fill="#047857"/>
+  <text x="382" y="159" font-family="JetBrains Mono, Cascadia Mono, Consolas, monospace" font-size="13" font-weight="500" fill="#065F46">+7.360</text>
+  <text x="203" y="211" text-anchor="end" font-family="Space Grotesk, Segoe UI, system-ui, sans-serif" font-size="13.5" font-weight="600" fill="#0C1824">thesysdev/openui</text>
+  <rect x="215" y="192" width="132" height="28" fill="#047857"/>
+  <text x="357" y="211" font-family="JetBrains Mono, Cascadia Mono, Consolas, monospace" font-size="13" font-weight="500" fill="#065F46">+6.157</text>
+  <text x="203" y="263" text-anchor="end" font-family="Space Grotesk, Segoe UI, system-ui, sans-serif" font-size="13.5" font-weight="600" fill="#0C1824">magnitudedev/magnitude</text>
+  <rect x="215" y="244" width="99" height="28" fill="#C2410C"/>
+  <text x="324" y="263" font-family="JetBrains Mono, Cascadia Mono, Consolas, monospace" font-size="13" font-weight="500" fill="#9A3412">+4.609</text>
+  <text x="203" y="315" text-anchor="end" font-family="Space Grotesk, Segoe UI, system-ui, sans-serif" font-size="13.5" font-weight="600" fill="#0C1824">tt-a1i/archify</text>
+  <rect x="215" y="296" width="94" height="28" fill="#047857"/>
+  <text x="319" y="315" font-family="JetBrains Mono, Cascadia Mono, Consolas, monospace" font-size="13" font-weight="500" fill="#065F46">+4.378</text>
+  <text x="215" y="362" text-anchor="middle" font-family="JetBrains Mono, Cascadia Mono, Consolas, monospace" font-size="12.5" fill="#3B4C5E">0</text>
+  <text x="343" y="362" text-anchor="middle" font-family="JetBrains Mono, Cascadia Mono, Consolas, monospace" font-size="12.5" fill="#3B4C5E">5.999</text>
+  <text x="472" y="362" text-anchor="middle" font-family="JetBrains Mono, Cascadia Mono, Consolas, monospace" font-size="12.5" fill="#3B4C5E">12.001</text>
+  <text x="600" y="362" text-anchor="middle" font-family="JetBrains Mono, Cascadia Mono, Consolas, monospace" font-size="12.5" fill="#3B4C5E">18.000</text>
+  <text x="407" y="384" text-anchor="middle" font-family="Space Grotesk, Segoe UI, system-ui, sans-serif" font-size="12" fill="#3B4C5E">Số sao tăng trong tuần (GitHub Trending Weekly Top)</text>
+</svg>
+      <figcaption>Nguồn: GitHub Trending Weekly (<code>trending_weekly_top15</code>).</figcaption>
+    </figure>
+  </section>
+
+  <section class="sec band-ice">
+    <h2>Trọng tâm Chuyên ngành: CAD/BIM/3D (AEC) &amp; OCR/Xuất bản Tài liệu</h2>
+    <p class="measure">
+      Kết hợp quét trực tiếp và danh mục theo dõi chuyên ngành để không bỏ sót các repo ngách có hàm lượng kỹ thuật cao nhưng ít sao hơn bảng Trending tổng (như <code>rhino-mcp</code> v4.16.0 với cơ chế hậu kiểm ý đồ <code>assert_geometry</code> và <code>docling</code> v2.157.0 vừa chốt bản sửa đọc biểu đồ nhiều tầng OpenXML).
+    </p>
+
+    <div class="table-scroll">
+      <table>
+        <thead>
+          <tr>
+            <th>Repository</th>
+            <th>Phân hệ</th>
+            <th>Quy mô &amp; Giấy phép</th>
+            <th>Điểm đột phá kỹ thuật đáng ứng dụng</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td class="repo-name"><a href="https://github.com/wrong-nebula/sculta" target="_blank" rel="noopener noreferrer">wrong-nebula/sculta</a></td>
+            <td>CAD / 3D B-Rep</td>
+            <td class="num-cell">15.940 ★ · Rust · GPL-3.0</td>
+            <td>Engine đa diện kín khối &amp; B-Rep thay headless Blender (77–89x nhanh hơn), xuất GLB, STEP AP214, bản vẽ SVG và lint va chạm.</td>
+          </tr>
+          <tr>
+            <td class="repo-name"><a href="https://github.com/tanishqbhattad/rhino-mcp" target="_blank" rel="noopener noreferrer">tanishqbhattad/rhino-mcp</a></td>
+            <td>Kiến trúc Rhino 8</td>
+            <td class="num-cell">41 ★ · C# · MIT</td>
+            <td>128 tools + Protocol 5.1 đa kênh, hậu kiểm ý đồ assert_geometry, find_unsupported, PDF tracing và pixel-diff trước/sau.</td>
+          </tr>
+          <tr>
+            <td class="repo-name"><a href="https://github.com/EL4CTEO/rust-blender-mcp" target="_blank" rel="noopener noreferrer">EL4CTEO/rust-blender-mcp</a></td>
+            <td>3D Blender MCP</td>
+            <td class="num-cell">741 ★ · Rust/PyO3 · Apache-2.0</td>
+            <td>Gọi tool Blender nhanh hơn 20–30x, batch 200 lệnh 1 transaction có Undo/Rollback và chế độ exec an toàn.</td>
+          </tr>
+          <tr>
+            <td class="repo-name"><a href="https://github.com/QuantGeekDev/awesome-ai-archviz" target="_blank" rel="noopener noreferrer">QuantGeekDev/awesome-ai-archviz</a></td>
+            <td>Hệ sinh thái AEC</td>
+            <td class="num-cell">142 ★ · CC0-1.0</td>
+            <td>Bản đồ đầy đủ MCP cho AutoCAD, Revit, Grasshopper, QGIS, EnergyPlus, Pynite và openBIM IFC-Lite.</td>
+          </tr>
+          <tr>
+            <td class="repo-name"><a href="https://github.com/weavon/weavon" target="_blank" rel="noopener noreferrer">weavon/weavon</a></td>
+            <td>Xuất bản Tài liệu</td>
+            <td class="num-cell">969 ★ · Rust · MIT/Apache-2.0</td>
+            <td>Thay thế Pandoc 3.14 trong 1 binary 9 MB (nhanh hơn 24–119x), xuất PDF không cần TeX, DOCX, RAG chunker và semantic diff.</td>
+          </tr>
+          <tr>
+            <td class="repo-name"><a href="https://github.com/docling-project/docling" target="_blank" rel="noopener noreferrer">docling-project/docling</a></td>
+            <td>OCR &amp; Bóc Office</td>
+            <td class="num-cell">71.746 ★ · v2.157.0 · MIT</td>
+            <td>Bản phát hành mới giữ trọn phân cấp biểu đồ nhiều tầng DOCX/XLSX/PPTX, đọc .docm/.dotx/.dotm và chạy offline hoàn toàn.</td>
+          </tr>
+          <tr>
+            <td class="repo-name"><a href="https://github.com/xiaomi-research/Xiaomi-OCR-0" target="_blank" rel="noopener noreferrer">xiaomi-research/Xiaomi-OCR-0</a></td>
+            <td>OCR Cục bộ 0.8B</td>
+            <td class="num-cell">1.310 ★ · Python · Apache-2.0</td>
+            <td>VLM 0.8B #1 Real5-OmniDocBench (95,24), bảng biểu 92,27 TEDS, công thức 97,84, kèm MCP server và GGUF/Ollama.</td>
+          </tr>
+          <tr>
+            <td class="repo-name"><a href="https://github.com/OpenBMB/MiniCPM-OCR" target="_blank" rel="noopener noreferrer">OpenBMB/MiniCPM-OCR</a></td>
+            <td>OCR + Thẩm định Jev</td>
+            <td class="num-cell">1.187 ★ · SDK 1.0.6 · Apache-2.0</td>
+            <td>Kết hợp PP-DocLayoutV4 với mô hình MiniCPM-OCR Jev đánh giá đúng/sai từng vùng scan, chạy được offline trên di động.</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+  </section>
+
+  <section class="sec">
+    <blockquote class="pull">
+      Hình học hợp lệ chưa chắc đúng ý đồ thiết kế; bản tin sạch chưa chắc thiếu góc khuất — chỉ kiến trúc có cổng kiểm chứng độc lập mới biến AI thành công cụ kỹ thuật tin cậy.
+    </blockquote>
+
+    <h2>Tổng hợp Hành động Ứng dụng &amp; Bộ lọc An ninh</h2>
+    <div class="table-scroll">
+      <table>
+        <thead>
+          <tr>
+            <th>Hạng mục</th>
+            <th>Công cụ tiêu biểu</th>
+            <th>Phương án triển khai an toàn</th>
+            <th>Giá trị mang lại</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td class="repo-name">Dựng khối 3D &amp; B-Rep CAD</td>
+            <td>wrong-nebula/sculta + rhino-mcp</td>
+            <td>Chạy sculta qua CLI ngoài (giữ sạch ranh giới GPL-3.0) và bổ sung hậu kiểm ý đồ assert_geometry / find_unsupported.</td>
+            <td>Xuất .glb, .step AP214, .svg và phát hiện lỗi lơ lửng ngay tại nguồn.</td>
+          </tr>
+          <tr>
+            <td class="repo-name">Tài liệu &amp; Báo cáo Kỹ thuật</td>
+            <td>weavon v0.3.0 + docling v2.157.0</td>
+            <td>Dùng weavon xuất PDF/DOCX không cần TeX và diff rev; học giải thuật đọc XML biểu đồ nhiều tầng của docling cho Add-in Office.</td>
+            <td>Chuỗi đọc ↔ xuất bản khép kín 100% offline.</td>
+          </tr>
+          <tr>
+            <td class="repo-name">Tư duy Tổ chức &amp; Tác tử</td>
+            <td>RinDig/icm-architect + thesysdev/openui</td>
+            <td>Tổ chức cây thư mục theo pha để nạp ngữ cảnh tăng dần; tối ưu luồng UI streaming tiết kiệm tới 67% token.</td>
+            <td>Giảm nhiễu context window và tăng độ tin cậy đầu ra.</td>
+          </tr>
+          <tr>
+            <td class="repo-name">Bộ lọc An ninh Nguồn mở</td>
+            <td>Cảnh báo Star-Bot</td>
+            <td>Đã cô lập các repo tỷ lệ fork/star &lt; 2,5%: liebridunin1973/meshmuse (1.416★ / 19 forks), onuncapca1973/patchmind-free-api-for-blender (713★ / 7 forks), righrasliastif1987/quadsmith (695★ / 8 forks), bigedpauprof1983/commonvault (678★ / 8 forks), sarvarbekabdupattoyev/dictator-win (821★ / 7 forks). Luôn kiểm SHA-256 trước khi chạy binary.</td>
+            <td>Loại bỏ nhiễu tăng trưởng ảo và rủi ro thực thi mã độc.</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+  </section>
+
+  <section class="sec">
+    <h2>Nguồn dữ liệu &amp; Tham chiếu kiểm chứng</h2>
+    <ol class="sources">
+      <li><a href="https://github.com/trending" target="_blank" rel="noopener noreferrer">GitHub Trending Capture (daily/weekly/monthly) — 10/12/2026</a></li>
+      <li><a href="https://github.com/larpcity/larp" target="_blank" rel="noopener noreferrer">larpcity/larp — larp (CNF Build) - GPL-3.0-or-later Xbox Series to Windows D3D12 compatibility layer source (commit 1c2a608). No game files, code, or assets.</a></li>
+      <li><a href="https://github.com/tiann/iDroid" target="_blank" rel="noopener noreferrer">tiann/iDroid — C++</a></li>
+      <li><a href="https://github.com/RitOnchain/awesome-claude-trading" target="_blank" rel="noopener noreferrer">RitOnchain/awesome-claude-trading — Curated list of awesome Claude trading resources.</a></li>
+      <li><a href="https://github.com/wrong-nebula/sculta" target="_blank" rel="noopener noreferrer">wrong-nebula/sculta — A 1.2 MB pure-Rust 3D modeling engine for AI agents, an independent alternative to headless Blender: B-rep modeling, CLI, and MCP server</a></li>
+      <li><a href="https://github.com/HKUDS/Game-Anything" target="_blank" rel="noopener noreferrer">HKUDS/Game-Anything — Game-Anything: Play Games. Learn Anything</a></li>
+      <li><a href="https://github.com/BladesmithNote/DolphinPro" target="_blank" rel="noopener noreferrer">BladesmithNote/DolphinPro — Unofficial enhanced Windows build of Dolphin Emulator for GameCube and Wii, with performance tweaks, an installer and a portable package.</a></li>
+      <li><a href="https://github.com/stablyai/orca" target="_blank" rel="noopener noreferrer">stablyai/orca — Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.</a></li>
+      <li><a href="https://github.com/Niko1221/Strata" target="_blank" rel="noopener noreferrer">Niko1221/Strata — Big AI models on any consumer hardware: one-click install for Windows / Linux / Mac. Strata inference engine supports all Intel, AMD, Nvidia and Apple hardware.</a></li>
+      <li><a href="https://github.com/VoltAgent/awesome-design-md" target="_blank" rel="noopener noreferrer">VoltAgent/awesome-design-md — A collection of DESIGN.md files analysis by popular brand design systems. Drop one into your project and let coding agents generate a matching UI.</a></li>
+      <li><a href="https://github.com/thesysdev/openui" target="_blank" rel="noopener noreferrer">thesysdev/openui — The Open Standard for Generative UI</a></li>
+      <li><a href="https://github.com/magnitudedev/magnitude" target="_blank" rel="noopener noreferrer">magnitudedev/magnitude — Open source inference engine that spreads models across your GPU, RAM, and SSD so they run on everyday Macs and PCs. Works on Apple Silicon, NVIDIA, AMD, Intel, or just a CPU.</a></li>
+      <li><a href="https://github.com/tanishqbhattad/rhino-mcp" target="_blank" rel="noopener noreferrer">tanishqbhattad/rhino-mcp — Kiến trúc Rhino 8</a></li>
+      <li><a href="https://github.com/EL4CTEO/rust-blender-mcp" target="_blank" rel="noopener noreferrer">EL4CTEO/rust-blender-mcp — 3D Blender MCP</a></li>
+    </ol>
+  </section>
+
+</main>
+</body>
+</html>

@@ -1,0 +1,34 @@
+﻿{
+    "captured_at_utc":  "2026-12-10T02:42:25.0549133Z",
+    "context_mode_home_exists":  false,
+    "files":  [
+                  {
+                      "path":  "C:\\Users\\Admin\\.gemini\\config\\mcp_config.json",
+                      "exists":  true,
+                      "sha256":  "4B2DDDDF218D155C51449C34EBCEBDA4FA2337358EAC6DEBE0FF4BB3739B722B",
+                      "size_bytes":  1414,
+                      "last_write_utc":  "2026-12-08T02:52:29.1681454Z"
+                  },
+                  {
+                      "path":  "C:\\Users\\Admin\\.gemini\\config\\hooks.json",
+                      "exists":  true,
+                      "sha256":  "CA3D163BAB055381827226140568F3BEF7EAAC187CEBD76878E0B63E9E442356",
+                      "size_bytes":  3,
+                      "last_write_utc":  "2026-12-07T03:31:18.2372526Z"
+                  },
+                  {
+                      "path":  "C:\\Users\\Admin\\.claude\\settings.json",
+                      "exists":  true,
+                      "sha256":  "1A9B5647DEF00849953CF5EC2B2653085D496347D538039DFC76CC8FC3B7F4E4",
+                      "size_bytes":  2536,
+                      "last_write_utc":  "2026-12-09T07:45:52.1399160Z"
+                  },
+                  {
+                      "path":  "D:\\ADD IN\\_luu-cuc-bo\\antigravity-nghien-cuu\\.agents\\hooks.json",
+                      "exists":  true,
+                      "sha256":  "F231583724319CDA2C341828D11CD871B56847E7C381027D6381E1AC1AB3C3A3",
+                      "size_bytes":  254,
+                      "last_write_utc":  "2026-12-08T10:44:25.1710454Z"
+                  }
+              ]
+}

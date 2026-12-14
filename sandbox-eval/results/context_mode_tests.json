@@ -1,0 +1,224 @@
+{
+  "executed_at_utc": "2026-12-10T02:46:15.610Z",
+  "node_version": "v24.22.3",
+  "cm_data_dir": "d:\\ANTIGRAVITY\\Hạ tầng Antigravity IDE & Đa Agent trên Windows 11\\sandbox-eval\\cm-data",
+  "fake_home": "d:\\ANTIGRAVITY\\Hạ tầng Antigravity IDE & Đa Agent trên Windows 11\\sandbox-eval\\fake-home",
+  "tests": [
+    {
+      "id": "T1_hook_pretooluse_posttooluse_and_stop",
+      "passed": true,
+      "details": {
+        "hWebFetch": {
+          "status": 0,
+          "stdout": "{\"hookSpecificOutput\":{\"hookEventName\":\"PreToolUse\",\"permissionDecision\":\"deny\",\"permissionDecisionReason\":\"context-mode: WebFetch sends its body into the conversation.\\nRun it here instead; the full output is indexed and only the part that matches your intent comes back.\\nTool: mcp__plugin_context-mode_context-mode__ctx_index, then mcp__plugin_context-mode_context-mode__ctx_search\\n{\\\"url\\\":\\\"https://example.com/docs\\\"}\"}}",
+          "stderr": "",
+          "parsed": {
+            "hookSpecificOutput": {
+              "hookEventName": "PreToolUse",
+              "permissionDecision": "deny",
+              "permissionDecisionReason": "context-mode: WebFetch sends its body into the conversation.\nRun it here instead; the full output is indexed and only the part that matches your intent comes back.\nTool: mcp__plugin_context-mode_context-mode__ctx_index, then mcp__plugin_context-mode_context-mode__ctx_search\n{\"url\":\"https://example.com/docs\"}"
+            }
+          }
+        },
+        "hBashCurlClaude": {
+          "status": 0,
+          "stdout": "",
+          "stderr": "",
+          "parsed": null
+        },
+        "hBashPostReplaceClaude_bytes": 555,
+        "hBashPostReplaceClaude_preview": "{\"hookSpecificOutput\":{\"hookEventName\":\"PostToolUse\",\"updatedToolOutput\":{\"interrupted\":false,\"stdout\":\"Cut, 153726 B: mcp__plugin_context-mode_context-mode__ctx_search({queries:[\\\"type big_log.log\\\"], source:\\\"s2\\\"}); queries:[\\\"\\\"] in order Or run: node 'd:\\\\ANTIGRAVITY\\\\Hạ tầng Antigravity IDE & Đa Agent trên Windows 11\\\\sandbox-eval\\\\context-mode-pkg\\\\node_modules\\\\context-mode\\\\search.mjs' s2 'type big_log.log' 'D:\\\\ANTIGRAVITY\\\\Hạ tầng Antigravity IDE & Đa Agent trên Windows 11\\\\sandbox-ev",
+        "hBashCurlCodex": {
+          "status": 0,
+          "stdout": "{\"hookSpecificOutput\":{\"hookEventName\":\"PreToolUse\",\"permissionDecision\":\"deny\",\"permissionDecisionReason\":\"context-mode: This curl/wget call sends its body into the conversation.\\nRun it here instead; the full output is indexed and only the part that matches your intent comes back.\\nTool: mcp__context_mode__ctx_execute\\n{\\\"language\\\":\\\"shell\\\",\\\"code\\\":\\\"curl -s https://example.com/api\\\",\\\"intent\\\":\\\"state what you need\\\"}\"}}",
+          "stderr": "",
+          "parsed": {
+            "hookSpecificOutput": {
+              "hookEventName": "PreToolUse",
+              "permissionDecision": "deny",
+              "permissionDecisionReason": "context-mode: This curl/wget call sends its body into the conversation.\nRun it here instead; the full output is indexed and only the part that matches your intent comes back.\nTool: mcp__context_mode__ctx_execute\n{\"language\":\"shell\",\"code\":\"curl -s https://example.com/api\",\"intent\":\"state what you need\"}"
+            }
+          }
+        },
+        "hBashLs": {
+          "status": 0,
+          "stdout": "",
+          "stderr": "",
+          "parsed": null
+        },
+        "hReadBig": {
+          "status": 0,
+          "stdout": "{\"hookSpecificOutput\":{\"hookEventName\":\"PreToolUse\",\"permissionDecision\":\"deny\",\"permissionDecisionReason\":\"context-mode: 153726-byte file, over the one-read limit. Run mcp__plugin_context-mode_context-mode__ctx_execute(language, code, file=\\\"d:\\\\ANTIGRAVITY\\\\Hạ tầng Antigravity IDE & Đa Agent trên Windows 11\\\\sandbox-eval\\\\fixtures\\\\allowed-root\\\\big_log.log\\\") and print only the answer.\"}}",
+          "stderr": "",
+          "parsed": {
+            "hookSpecificOutput": {
+              "hookEventName": "PreToolUse",
+              "permissionDecision": "deny",
+              "permissionDecisionReason": "context-mode: 153726-byte file, over the one-read limit. Run mcp__plugin_context-mode_context-mode__ctx_execute(language, code, file=\"d:\\ANTIGRAVITY\\Hạ tầng Antigravity IDE & Đa Agent trên Windows 11\\sandbox-eval\\fixtures\\allowed-root\\big_log.log\") and print only the answer."
+            }
+          }
+        },
+        "hGeminiWeb": {
+          "status": 0,
+          "stdout": "{\"decision\":\"deny\",\"reason\":\"context-mode: WebFetch sends its body into the conversation.\\nRun it here instead; the full output is indexed and only the part that matches your intent comes back.\\nTool: mcp_context-mode_ctx_index, then mcp_context-mode_ctx_search\\n{\\\"url\\\":\\\"https://example.com/docs\\\"}\"}",
+          "stderr": "",
+          "parsed": {
+            "decision": "deny",
+            "reason": "context-mode: WebFetch sends its body into the conversation.\nRun it here instead; the full output is indexed and only the part that matches your intent comes back.\nTool: mcp_context-mode_ctx_index, then mcp_context-mode_ctx_search\n{\"url\":\"https://example.com/docs\"}"
+          }
+        },
+        "hStop": {
+          "status": 0,
+          "stdout": "",
+          "stderr": "hooks: decode failed: claude-code: unknown hook event Stop",
+          "parsed": null
+        }
+      }
+    },
+    {
+      "id": "T2_setup_dry_run_and_hook_preservation",
+      "passed": true,
+      "details": {
+        "setup_exit_code": 0,
+        "setup_stdout": "{\"command\":\"setup\",\"dryRun\":true,\"exitCode\":0,\"agents\":[{\"id\":\"claude-code\",\"status\":\"PASS\",\"v1\":[],\"changes\":[{\"command\":[\"claude\",\"plugin\",\"marketplace\",\"add\",\"d:\\\\ANTIGRAVITY\\\\Hạ tầng Antigravity IDE & Đa Agent trên Windows 11\\\\sandbox-eval\\\\context-mode-pkg\\\\node_modules\\\\context-mode\"]},{\"command\":[\"claude\",\"plugin\",\"install\",\"context-mode@context-mode\"]}],\"checks\":[],\"bin\":\"C:\\\\Users\\\\Admin\\\\AppData\\\\Roaming\\\\npm\\\\node_modules\\\\@anthropic-ai\\\\claude-code\\\\bin\\\\claude.exe\"},{\"id\":\"codex\",\"status\":\"PASS\",\"v1\":[],\"changes\":[{\"file\":\"d:\\\\ANTIGRAVITY\\\\Hạ tầng Antigravity IDE & Đa Agent trên Windows 11\\\\sandbox-eval\\\\fake-home\\\\.codex\\\\config.toml\",\"path\":\"mcp_servers.context-mode\",\"after\":{\"omit_tools_from\":[\"deferred\"],\"default_tools_approval_mode\":\"approve\",\"command\":\"C:\\\\Program Files\\\\nodejs\\\\node.exe\",\"args\":[\"d:\\\\ANTIGRAVITY\\\\Hạ tầng Antigravity IDE & Đa Agent trên Windows 11\\\\sandbox-eval\\\\context-mode-pkg\\\\node_modules\\\\context-mode\\\\server.mjs\",\"--agent\",\"codex\"]}},{\"file\":\"d:\\\\ANTIGRAVITY\\\\Hạ tầng Antigravity IDE & Đa Agent trên Windows 11\\\\sandbox-eval\\\\fake-home\\\\.codex\\\\config.toml\",\"path\":\"hooks.state.d:\\\\ANTIGRAVITY\\\\Hạ tầng Antigravity IDE & Đa Agent trên Windows 11\\\\sandbox-eval\\\\fake-home\\\\.codex\\\\hooks.json:session_start:0:0\",\"after\":{\"trusted_hash\":\"sha256:3ca95c4c58c86e2b8980ee79be4af574e242b65052912ae152f034da9bc85a4d\"}},{\"file\":\"d:\\\\ANTIGRAVITY\\\\Hạ tầng Antigravity IDE & Đa Agent trên Windows 11\\\\sandbox-eval\\\\fake-home\\\\.codex\\\\config.toml\",\"path\":\"hooks.state.d:\\\\ANTIGRAVITY\\\\Hạ tầng Antigravity IDE & Đa Agent trên Windows 11\\\\sandbox-eval\\\\fake-home\\\\.codex\\\\hooks.json:user_prompt_submit:0:0\",\"after\":{\"trusted_hash\":\"sha256:e7cadd0abe4b2b239023d932c954fec4c1f386a2acade1638c9b40b66ffe6f3a\"}},{\"file\":\"d:\\\\ANTIGRAVITY\\\\Hạ tầng Antigravity IDE & Đa Agent trên Windows 11\\\\sandbox-eval\\\\fake-home\\\\.codex\\\\config.toml\",\"path\":\"hooks.state.d:\\\\ANTIGRAVITY\\\\Hạ tầng Antigravity IDE & Đa Agent trên Windows 11\\\\sandbox-eval\\\\fake-home\\\\.codex\\\\hooks.json:pre_tool_use:0:0\",\"after\":{\"trusted_hash\":\"sha256:c039b85933e76646975cd2fbe5bc6c0047266d4a1c23cf99fe8c04cc727a7542\"}},{\"file\":\"d:\\\\ANTIGRAVITY\\\\Hạ tầng Antigravity IDE & Đa Agent trên Windows 11\\\\sandbox-eval\\\\fake-home\\\\.codex\\\\config.toml\",\"path\":\"hooks.state.d:\\\\ANTIGRAVITY\\\\Hạ tầng Antigravity IDE & Đa Agent trên Windows 11\\\\sandbox-eval\\\\fake-home\\\\.codex\\\\hooks.json:post_tool_use:0:0\",\"after\":{\"trusted_hash\":\"sha256:e32e42107c4198a09ae5eef19511b31e80ff2302c179428e937ee25ceff25bef\"}},{\"file\":\"d:\\\\ANTIGRAVITY\\\\Hạ tầng Antigravity IDE & Đa Agent trên Windows 11\\\\sandbox-eval\\\\fake-home\\\\.codex\\\\hooks.json\",\"path\":\"hooks\",\"after\":{\"SessionStart\":[{\"hooks\":[{\"type\":\"command\",\"command\":\"node \\\"d:\\\\ANTIGRAVITY\\\\Hạ tầng Antigravity IDE & Đa Agent trên Windows 11\\\\sandbox-eval\\\\context-mode-pkg\\\\node_modules\\\\context-mode\\\\hook.mjs\\\" --agent codex\",\"timeout\":5}]}],\"UserPromptSubmit\":[{\"hooks\":[{\"type\":\"command\",\"command\":\"node \\\"d:\\\\ANTIGRAVITY\\\\Hạ tầng Antigravity IDE & Đa Agent trên Windows 11\\\\sandbox-eval\\\\context-mode-pkg\\\\node_modules\\\\context-mode\\\\hook.mjs\\\" --agent codex\",\"timeout\":5}]}],\"PreToolUse\":[{\"hooks\":[{\"type\":\"command\",\"command\":\"node \\\"d:\\\\ANTIGRAVITY\\\\Hạ tầng Antigravity IDE & Đa Agent trên Windows 11\\\\sandbox-eval\\\\context-mode-pkg\\\\node_modules\\\\context-mode\\\\hook.mjs\\\" --agent codex\",\"timeout\":5}],\"matcher\":\"^(Bash|apply_patch|mcp__context_mode__ctx_.*)$\"}],\"PostToolUse\":[{\"hooks\":[{\"type\":\"command\",\"command\":\"node \\\"d:\\\\ANTIGRAVITY\\\\Hạ tầng Antigravity IDE & Đa Agent trên Windows 11\\\\sandbox-eval\\\\context-mode-pkg\\\\node_modules\\\\context-mode\\\\hook.mjs\\\" --agent codex\",\"timeout\":5}],\"matcher\":\"^(Bash|apply_patch|mcp__context_mode__ctx_.*)$\"}]}},{\"file\":\"d:\\\\ANTIGRAVITY\\\\Hạ tầng Antigravity IDE & Đa Agent trên Windows 11\\\\sandbox-eval\\\\fake-home\\\\.codex\\\\skills\\\\ctx-doctor\\\\SKILL.md\",\"path\":\"ctx-doctor\",\"before\":null,\"after\":\"SKILL.md\"},{\"file\":\"d:\\\\ANTIGRAVITY\\\\Hạ tầng Antigravity IDE & Đa Agent trên Windows 11\\\\sandbox-eval\\\\fake-home\\\\.codex\\\\skills\\\\ctx-stats\\\\SKILL.md\",\"path\":\"ctx-stats\",\"before\":null,\"after\":\"SKILL.md\"},{\"file\":\"d:\\\\ANTIGRAVITY\\\\Hạ tầng Antigravity IDE & Đa Agent trên Windows 11\\\\sandbox-eval\\\\fake-home\\\\.codex\\\\skills\\\\ctx-upgrade\\\\SKILL.md\",\"path\":\"ctx-upgrade\",\"before\":null,\"after\":\"SKILL.md\"}],\"checks\":[]},{\"id\":\"gemini\",\"status\":\"SKIPPED\",\"v1\":[],\"changes\":[],\"checks\":[],\"reason\":\"gemini not on PATH\"}]}",
+        "setup_stderr": "",
+        "claude_settings_unchanged": true,
+        "agents_hooks_unchanged": true
+      }
+    },
+    {
+      "id": "T3_mcp_fts5_index_search_execute",
+      "passed": true,
+      "details": {
+        "raw_big_log_bytes": 153726,
+        "rIndex": {
+          "isError": false,
+          "text": "Indexed 1 source(s), 38 chunk(s) from s3. Label: big_log_test",
+          "bytes": 61,
+          "elapsedMs": 46.5
+        },
+        "rSearchHit": {
+          "isError": false,
+          "text": "Query \"E_TIMEOUT upstream pipe\":\nbig_log_test #37: -12-10T09:00:57Z INFO  [runner] processed chunk id=1797 bytes=4096 status=200 ok\n2026-12-10T09:00:58Z INFO  [runner] processed chunk id=1798 bytes=4096 status=200 ok\n2026-12-10T09:00:59Z INFO  [runner] processed chunk id=1799 bytes=4096 status=200 ok\n2026-12-10T09:00:00Z ERROR [worker-0] E_TIMEOUT code=504 request_id=req-1800 message=upstream pipe stalled at step 1800\nbig_log_test #21: 2026-12-10T09:00:30Z ERROR [worker-2] E_TIMEOUT code=504 request_id=req-1050 message=upstream pipe stalled at step 1050\n2026-12-10T09:00:31Z INFO  [runner] processed chunk id=1051 bytes=4096 status=200 ok\n2026-12-10T09:00:32Z INFO  [runner] processed chunk id=1052 bytes=4096 status=200 ok\n2026-12-10T09:00:33Z INFO  [runner] processed chunk id=1053 bytes=4096 status=200 ok\n2026-12-10T09:00:34Z INFO  [runner] processed chunk id=1054 bytes=4096 status=200 ok\n2026-12-10T09:00:35Z INFO  [runner] processed chunk id=1055 bytes=4096 status=200 ok\n2026-12-10T09:00:36Z INFO  [runner] processed chunk id=1056 bytes=4096 status=200 ok\n2026-12-10T09:00:37Z INFO  [runner] processed chunk id=1057 bytes=4096 status=200 ok\n2026-12-10T09:00:38Z INFO  [runner] processed chunk id=1058 bytes=4096 status=200 ok\nbig_log_test #6: 2026-12-10T09:00:00Z ERROR [worker-0] E_TIMEOUT code=504 request_id=req-300 message=upstream pipe stalled at step 300\n2026-12-10T09:00:01Z INFO  [runner] processed chunk id=301 bytes=4096 status=200 ok\n2026-12-10T09:00:02Z INFO  [runner] processed chunk id=302 bytes=4096 status=200 ok\n2026-12-10T09:00:03Z INFO  [runner] processed chunk id=303 bytes=4096 status=200 ok\n2026-12-10T09:00:04Z INFO  [runner] processed chunk id=304 bytes=4096 status=200 ok\n2026-12-10T09:00:05Z INFO  [runner] processed chunk id=305 bytes=4096 status=200 ok\n2026-12-10T09:00:06Z INFO  [runner] processed chunk id=306 bytes=4096 status=200 ok\n2026-12-10T09:00:07Z INFO  [runner] processed chunk id=307 bytes=4096 status=200 ok\n2026-12-10T09:00:08Z INFO  [runner] processed chunk id=308 bytes=4096 status=200 ok\nbig_log_test #3: 2026-12-10T09:00:30Z ERROR [worker-2] E_TIMEOUT code=504 request_id=req-150 message=upstream pipe stalled at step 150\n2026-12-10T09:00:31Z INFO  [runner] processed chunk id=151 bytes=4096 status=200 ok\n2026-12-10T09:00:32Z INFO  [runner] processed chunk id=152 bytes=4096 status=200 ok\n2026-12-10T09:00:33Z INFO  [runner] processed chunk id=153 bytes=4096 status=200 ok\n2026-12-10T09:00:34Z INFO  [runner] processed chunk id=154 bytes=4096 status=200 ok\n2026-12-10T09:00:35Z INFO  [runner] processed chunk id=155 bytes=4096 status=200 ok\n2026-12-10T09:00:36Z INFO  [runner] processed chunk id=156 bytes=4096 status=200 ok\n2026-12-10T09:00:37Z INFO  [runner] processed chunk id=157 bytes=4096 status=200 ok\n2026-12-10T09:00:38Z INFO  [runner] processed chunk id=158 bytes=4096 status=200 ok\nbig_log_test #27: 2026-12-10T09:00:30Z ERROR [worker-2] E_TIMEOUT code=504 request_id=req-1350 message=upstream pipe stalled at step 1350\n2026-12-10T09:00:31Z INFO  [runner] processed chunk id=1351 bytes=4096 status=200 ok\n2026-12-10T09:00:32Z INFO  [runner] processed chunk id=1352 bytes=4096 status=200 ok\n2026-12-10T09:00:33Z INFO  [runner] processed chunk id=1353 bytes=4096 status=200 ok\n2026-12-10T09:00:34Z INFO  [runner] processed chunk id=1354 bytes=4096 status=200 ok\n2026-12-10T09:00:35Z INFO  [runner] processed chunk id=1355 bytes=4096 status=200 ok\n2026-12-10T09:00:36Z INFO  [runner] processed chunk id=1356 bytes=4096 status=200 ok\n2026-12-10T09:00:37Z INFO  [runner] processed chunk id=1357 bytes=4096 status=200 ok\n2026-12-10T09:00:38Z INFO  [runner] processed chunk id=1358 bytes=4096 status=200 ok\nMore: ctx_search({queries:[\"E_TIMEOUT upstream pipe\"], scope:\"worktree\", source:\"big_log_test\", offset:5})",
+          "bytes": 3778,
+          "elapsedMs": 20.42
+        },
+        "rSearchMissing": {
+          "isError": true,
+          "text": "No hits in scope \"session\" across 0 source(s).\nSource \"missing_source_probe\" is not a stored source in scope \"session\".\nStored sources, newest first: \"big_log_test\". ctx_search({queries:[], scope:\"session\", sort:\"timeline\"}) lists them all.",
+          "bytes": 240,
+          "elapsedMs": 17.44
+        },
+        "rExec": {
+          "isError": false,
+          "text": "errors=12\n2026-12-10T09:00:30Z ERROR [worker-2] E_TIMEOUT code=504 request_id=req-150 message=upstream pipe stalled at step 150\r\n2026-12-10T09:00:00Z ERROR [worker-0] E_TIMEOUT code=504 request_id=req-300 message=upstream pipe stalled at step 300\r\n2026-12-10T09:00:30Z ERROR [worker-2] E_TIMEOUT code=504 request_id=req-450 message=upstream pipe stalled at step 450\r\n",
+          "bytes": 367,
+          "elapsedMs": 78.81
+        }
+      }
+    },
+    {
+      "id": "T4_isolated_sqlite_db_and_zero_real_home_touch",
+      "passed": true,
+      "details": {
+        "cm_data_files": [
+          "d:\\ANTIGRAVITY\\Hạ tầng Antigravity IDE & Đa Agent trên Windows 11\\sandbox-eval\\cm-data\\hook-errors.log",
+          "d:\\ANTIGRAVITY\\Hạ tầng Antigravity IDE & Đa Agent trên Windows 11\\sandbox-eval\\cm-data\\projects\\924cf784fd3a6992\\context.db"
+        ],
+        "real_home_context_mode_exists": false
+      }
+    }
+  ],
+  "mcp_server_info": {
+    "name": "context-mode",
+    "version": "dev"
+  },
+  "mcp_tools": [
+    {
+      "name": "ctx_execute",
+      "required": [
+        "language",
+        "code"
+      ],
+      "properties": [
+        "language",
+        "code",
+        "file",
+        "intent",
+        "timeoutMs",
+        "background",
+        "summary"
+      ]
+    },
+    {
+      "name": "ctx_batch",
+      "required": [
+        "commands",
+        "queries"
+      ],
+      "properties": [
+        "commands",
+        "queries"
+      ]
+    },
+    {
+      "name": "ctx_index",
+      "required": [],
+      "properties": [
+        "path",
+        "content",
+        "url",
+        "source"
+      ]
+    },
+    {
+      "name": "ctx_search",
+      "required": [
+        "queries"
+      ],
+      "properties": [
+        "queries",
+        "scope",
+        "source",
+        "offset",
+        "sort",
+        "after"
+      ]
+    },
+    {
+      "name": "ctx_resume",
+      "required": [],
+      "properties": [
+        "session",
+        "seq"
+      ]
+    },
+    {
+      "name": "ctx_stats",
+      "required": [],
+      "properties": []
+    },
+    {
+      "name": "ctx_doctor",
+      "required": [],
+      "properties": []
+    },
+    {
+      "name": "ctx_upgrade",
+      "required": [],
+      "properties": [
+        "mode",
+        "confirmDelete"
+      ]
+    },
+    {
+      "name": "ctx_purge",
+      "required": [],
+      "properties": [
+        "session",
+        "source",
+        "project"
+      ]
+    }
+  ]
+}

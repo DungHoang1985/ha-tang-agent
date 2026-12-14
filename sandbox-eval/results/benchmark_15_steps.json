@@ -1,0 +1,456 @@
+{
+  "executed_at_utc": "2026-12-10T02:47:06.319Z",
+  "corpus_dir": "d:\\ANTIGRAVITY\\Hạ tầng Antigravity IDE & Đa Agent trên Windows 11\\sandbox-eval\\fixtures\\bench-repo",
+  "step_count": 15,
+  "baseline_powershell": {
+    "total_ms": 6924.29,
+    "total_bytes": 248640
+  },
+  "fastsh_seq_cold": {
+    "mcp_init_ms": 29.21,
+    "total_ms": 98.89,
+    "total_bytes": 28280,
+    "speedup_vs_baseline": 70.02,
+    "byte_reduction_pct": 88.63
+  },
+  "fastsh_seq_warm": {
+    "total_ms": 75.8,
+    "total_bytes": 28280,
+    "speedup_vs_baseline": 91.35,
+    "byte_reduction_pct": 88.63
+  },
+  "fastsh_batch_2calls": {
+    "total_ms": 29.12,
+    "total_bytes": 14610,
+    "speedup_vs_baseline": 237.78,
+    "byte_reduction_pct": 94.12
+  },
+  "context_mode_seq": {
+    "mcp_init_ms": 316.57,
+    "total_ms": 1269.69,
+    "total_bytes": 23155,
+    "speedup_vs_baseline": 5.45,
+    "byte_reduction_pct": 90.69
+  },
+  "details": {
+    "baseline": {
+      "totalMs": 6924.29,
+      "totalBytes": 248640,
+      "steps": [
+        {
+          "name": "S01_list_files",
+          "exitCode": 0,
+          "ms": 588.65,
+          "bytes": 552
+        },
+        {
+          "name": "S02_count_lines",
+          "exitCode": 0,
+          "ms": 734.77,
+          "bytes": 250
+        },
+        {
+          "name": "S03_grep_log_timeout",
+          "exitCode": 0,
+          "ms": 481.08,
+          "bytes": 1494
+        },
+        {
+          "name": "S04_grep_fence_root",
+          "exitCode": 0,
+          "ms": 429.77,
+          "bytes": 453
+        },
+        {
+          "name": "S05_read_machine_facts",
+          "exitCode": 0,
+          "ms": 402.24,
+          "bytes": 709
+        },
+        {
+          "name": "S06_headings_2026_12_10",
+          "exitCode": 0,
+          "ms": 473.43,
+          "bytes": 1017
+        },
+        {
+          "name": "S07_inspect_deep_verif_raw",
+          "exitCode": 0,
+          "ms": 399.67,
+          "bytes": 71399
+        },
+        {
+          "name": "S08_tail_big_log",
+          "exitCode": 0,
+          "ms": 404.34,
+          "bytes": 2615
+        },
+        {
+          "name": "S09_grep_decide_security",
+          "exitCode": 0,
+          "ms": 432.63,
+          "bytes": 435
+        },
+        {
+          "name": "S10_grep_search_zerohits",
+          "exitCode": 0,
+          "ms": 428.59,
+          "bytes": 785
+        },
+        {
+          "name": "S11_slice_fence_170_260",
+          "exitCode": 0,
+          "ms": 408,
+          "bytes": 3779
+        },
+        {
+          "name": "S12_read_plan_md",
+          "exitCode": 0,
+          "ms": 394.94,
+          "bytes": 8186
+        },
+        {
+          "name": "S13_extract_verified_shas",
+          "exitCode": 0,
+          "ms": 502.16,
+          "bytes": 543
+        },
+        {
+          "name": "S14_read_big_log_raw",
+          "exitCode": 0,
+          "ms": 431.27,
+          "bytes": 153725
+        },
+        {
+          "name": "S15_head_digest_rs",
+          "exitCode": 0,
+          "ms": 412.36,
+          "bytes": 2698
+        }
+      ]
+    },
+    "fastshCold": {
+      "totalMs": 98.89,
+      "totalBytes": 28280,
+      "steps": [
+        {
+          "name": "S01_list_files",
+          "isError": false,
+          "ms": 2.99,
+          "bytes": 689
+        },
+        {
+          "name": "S02_count_lines",
+          "isError": false,
+          "ms": 16.93,
+          "bytes": 304
+        },
+        {
+          "name": "S03_grep_log_timeout",
+          "isError": false,
+          "ms": 7.8,
+          "bytes": 1499
+        },
+        {
+          "name": "S04_grep_fence_root",
+          "isError": false,
+          "ms": 7.15,
+          "bytes": 464
+        },
+        {
+          "name": "S05_read_machine_facts",
+          "isError": false,
+          "ms": 2.19,
+          "bytes": 725
+        },
+        {
+          "name": "S06_headings_2026_12_10",
+          "isError": false,
+          "ms": 6.75,
+          "bytes": 1018
+        },
+        {
+          "name": "S07_inspect_deep_verif_digest",
+          "isError": false,
+          "ms": 15.06,
+          "bytes": 4013
+        },
+        {
+          "name": "S08_tail_big_log",
+          "isError": false,
+          "ms": 2.25,
+          "bytes": 2632
+        },
+        {
+          "name": "S09_grep_decide_security",
+          "isError": false,
+          "ms": 7.76,
+          "bytes": 448
+        },
+        {
+          "name": "S10_grep_search_zerohits",
+          "isError": false,
+          "ms": 7.02,
+          "bytes": 793
+        },
+        {
+          "name": "S11_slice_fence_170_260",
+          "isError": false,
+          "ms": 2.61,
+          "bytes": 4194
+        },
+        {
+          "name": "S12_read_plan_md",
+          "isError": false,
+          "ms": 2.1,
+          "bytes": 6644
+        },
+        {
+          "name": "S13_extract_verified_shas",
+          "isError": false,
+          "ms": 2.6,
+          "bytes": 393
+        },
+        {
+          "name": "S14_digest_big_log",
+          "isError": false,
+          "ms": 13.05,
+          "bytes": 1749
+        },
+        {
+          "name": "S15_head_digest_rs",
+          "isError": false,
+          "ms": 2.09,
+          "bytes": 2715
+        }
+      ]
+    },
+    "fastshWarm": {
+      "totalMs": 75.8,
+      "totalBytes": 28280,
+      "steps": [
+        {
+          "name": "S01_list_files",
+          "isError": false,
+          "ms": 1.65,
+          "bytes": 689
+        },
+        {
+          "name": "S02_count_lines",
+          "isError": false,
+          "ms": 9.75,
+          "bytes": 303
+        },
+        {
+          "name": "S03_grep_log_timeout",
+          "isError": false,
+          "ms": 6.41,
+          "bytes": 1499
+        },
+        {
+          "name": "S04_grep_fence_root",
+          "isError": false,
+          "ms": 12.4,
+          "bytes": 465
+        },
+        {
+          "name": "S05_read_machine_facts",
+          "isError": false,
+          "ms": 1.75,
+          "bytes": 725
+        },
+        {
+          "name": "S06_headings_2026_12_10",
+          "isError": false,
+          "ms": 7.17,
+          "bytes": 1018
+        },
+        {
+          "name": "S07_inspect_deep_verif_digest",
+          "isError": false,
+          "ms": 3.68,
+          "bytes": 4013
+        },
+        {
+          "name": "S08_tail_big_log",
+          "isError": false,
+          "ms": 2.2,
+          "bytes": 2632
+        },
+        {
+          "name": "S09_grep_decide_security",
+          "isError": false,
+          "ms": 6.76,
+          "bytes": 448
+        },
+        {
+          "name": "S10_grep_search_zerohits",
+          "isError": false,
+          "ms": 7.86,
+          "bytes": 793
+        },
+        {
+          "name": "S11_slice_fence_170_260",
+          "isError": false,
+          "ms": 1.69,
+          "bytes": 4194
+        },
+        {
+          "name": "S12_read_plan_md",
+          "isError": false,
+          "ms": 2.13,
+          "bytes": 6644
+        },
+        {
+          "name": "S13_extract_verified_shas",
+          "isError": false,
+          "ms": 2.24,
+          "bytes": 393
+        },
+        {
+          "name": "S14_digest_big_log",
+          "isError": false,
+          "ms": 7.59,
+          "bytes": 1749
+        },
+        {
+          "name": "S15_head_digest_rs",
+          "isError": false,
+          "ms": 2.22,
+          "bytes": 2715
+        }
+      ]
+    },
+    "fastshBatch": {
+      "totalMs": 29.12,
+      "totalBytes": 14610,
+      "batches": [
+        {
+          "batch": 1,
+          "cmds": 10,
+          "ms": 19.74,
+          "bytes": 8036,
+          "isError": false
+        },
+        {
+          "batch": 2,
+          "cmds": 5,
+          "ms": 9.22,
+          "bytes": 6574,
+          "isError": false
+        }
+      ]
+    },
+    "cmSeq": {
+      "totalMs": 1269.69,
+      "totalBytes": 23155,
+      "steps": [
+        {
+          "name": "S01_list_files",
+          "tool": "ctx_execute",
+          "isError": false,
+          "ms": 147.35,
+          "bytes": 249
+        },
+        {
+          "name": "S02_count_lines",
+          "tool": "ctx_execute",
+          "isError": false,
+          "ms": 98.36,
+          "bytes": 228
+        },
+        {
+          "name": "S03_grep_log_timeout",
+          "tool": "ctx_execute",
+          "isError": false,
+          "ms": 94.21,
+          "bytes": 1494
+        },
+        {
+          "name": "S04_grep_fence_root",
+          "tool": "ctx_execute",
+          "isError": false,
+          "ms": 92.05,
+          "bytes": 453
+        },
+        {
+          "name": "S05_read_machine_facts",
+          "tool": "ctx_execute",
+          "isError": false,
+          "ms": 91.96,
+          "bytes": 708
+        },
+        {
+          "name": "S06_headings_2026_12_10",
+          "tool": "ctx_execute",
+          "isError": false,
+          "ms": 83.96,
+          "bytes": 1001
+        },
+        {
+          "name": "S07_index_deep_verif",
+          "tool": "ctx_index",
+          "isError": false,
+          "ms": 19.45,
+          "bytes": 99
+        },
+        {
+          "name": "S08_tail_big_log",
+          "tool": "ctx_execute",
+          "isError": false,
+          "ms": 88.71,
+          "bytes": 2614
+        },
+        {
+          "name": "S09_grep_decide_security",
+          "tool": "ctx_execute",
+          "isError": false,
+          "ms": 89.51,
+          "bytes": 431
+        },
+        {
+          "name": "S10_grep_search_zerohits",
+          "tool": "ctx_execute",
+          "isError": false,
+          "ms": 86.36,
+          "bytes": 776
+        },
+        {
+          "name": "S11_slice_fence_170_260",
+          "tool": "ctx_execute",
+          "isError": false,
+          "ms": 88.9,
+          "bytes": 3779
+        },
+        {
+          "name": "S12_read_plan_md",
+          "tool": "ctx_execute",
+          "isError": false,
+          "ms": 89.85,
+          "bytes": 6628
+        },
+        {
+          "name": "S13_extract_verified_shas",
+          "tool": "ctx_execute",
+          "isError": false,
+          "ms": 92.75,
+          "bytes": 430
+        },
+        {
+          "name": "S14_search_deep_verif_fts5",
+          "tool": "ctx_search",
+          "isError": false,
+          "ms": 12.9,
+          "bytes": 1567
+        },
+        {
+          "name": "S15_head_digest_rs",
+          "tool": "ctx_execute",
+          "isError": false,
+          "ms": 93.07,
+          "bytes": 2698
+        }
+      ]
+    }
+  }
+}

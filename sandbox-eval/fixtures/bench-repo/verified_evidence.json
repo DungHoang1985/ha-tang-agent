@@ -1,0 +1,939 @@
+{
+  "captured_at_utc": "2026-12-10T01:06:53+00:00",
+  "commits": {
+    "a0bd015": {
+      "repo": "docling-project/docling",
+      "sha": "a0bd0155522ad8d058d78a642f65b7fb4335a652",
+      "short_sha": "a0bd015",
+      "message": "fix(docx,xlsx,pptx): keep every level of multi-level chart categories (#5683)",
+      "files": [
+        "docling/backend/msexcel_backend.py",
+        "docling/backend/mspowerpoint_backend.py",
+        "docling/backend/msword_backend.py",
+        "docling/backend/utils/chartex.py",
+        "docling/backend/utils/charts.py",
+        "tests/test_backend_msexcel_charts.py",
+        "tests/test_backend_msword.py",
+        "tests/test_backend_pptx_charts.py"
+      ],
+      "verified_via": "github_api"
+    },
+    "63524cc": {
+      "repo": "docling-project/docling",
+      "sha": "63524ccd3249a038abb61fbd86f479186bf79795",
+      "short_sha": "63524cc",
+      "message": "fix(msword): load .docm, .dotx and .dotm instead of failing before extraction (#5652)",
+      "files": [
+        "docling/backend/msword_backend.py",
+        "tests/test_backend_msword.py"
+      ],
+      "verified_via": "github_api"
+    },
+    "109cd1f": {
+      "repo": "QwinkleTee/fastsh",
+      "sha": "109cd1fe2f0fdee8998b4e9c1cd88846546b2f88",
+      "short_sha": "109cd1f",
+      "message": "",
+      "files": [],
+      "verified_via": "deep_verify_projects"
+    },
+    "2852b16": {
+      "repo": "KIvanow/sessionly",
+      "sha": "2852b163dfb9e4f1d922fed0967581391fbcad73",
+      "short_sha": "2852b16",
+      "message": "",
+      "files": [],
+      "verified_via": "deep_verify_projects"
+    },
+    "848dd7c": {
+      "repo": "cursor/plugins",
+      "sha": "848dd7c4ce57b59a2a505ff9e2a972218e5d4389",
+      "short_sha": "848dd7c",
+      "message": "",
+      "files": [],
+      "verified_via": "deep_verify_projects"
+    },
+    "df9c241": {
+      "repo": "ChromeDevTools/chrome-devtools-mcp",
+      "sha": "df9c2410fd016eb67514afb07f5b2d8c548b6cc7",
+      "short_sha": "df9c241",
+      "message": "",
+      "files": [],
+      "verified_via": "deep_verify_projects"
+    },
+    "9c9560a": {
+      "repo": "obsidianmd/obsidian-skills",
+      "sha": "9c9560a870fd490b0e1a847f2c8401a50e2d931d",
+      "short_sha": "9c9560a",
+      "message": "",
+      "files": [],
+      "verified_via": "deep_verify_projects"
+    },
+    "9a979fd": {
+      "repo": "igorsyrbu/openboard",
+      "sha": "9a979fd879a31b462f17483ea90ca38375fbfa5a",
+      "short_sha": "9a979fd",
+      "message": "",
+      "files": [],
+      "verified_via": "deep_verify_projects"
+    },
+    "3091882": {
+      "repo": "replit/datacat",
+      "sha": "309188228774a62e8304839c14df79aaf707eb03",
+      "short_sha": "3091882",
+      "message": "",
+      "files": [],
+      "verified_via": "deep_verify_projects"
+    },
+    "4460b0f": {
+      "repo": "ersinkoc/AI-Video-Factory",
+      "sha": "4460b0f5e23cccb80ee417e25519dbd92057a678",
+      "short_sha": "4460b0f",
+      "message": "",
+      "files": [],
+      "verified_via": "deep_verify_projects"
+    },
+    "b6ad64d": {
+      "repo": "MrTangLuyao/sniplite",
+      "sha": "b6ad64dbd1565cea3d855200cf8910c866846e81",
+      "short_sha": "b6ad64d",
+      "message": "",
+      "files": [],
+      "verified_via": "deep_verify_projects"
+    },
+    "980a0d1": {
+      "repo": "Belluxx/sharp-search",
+      "sha": "980a0d14e5bada254743cfad71337309f6163b83",
+      "short_sha": "980a0d1",
+      "message": "",
+      "files": [],
+      "verified_via": "deep_verify_projects"
+    },
+    "b3d4b4a": {
+      "repo": "tradermonty/claude-trading-skills",
+      "sha": "b3d4b4a9e021e16c183904df3de4367925f99e47",
+      "short_sha": "b3d4b4a",
+      "message": "",
+      "files": [],
+      "verified_via": "deep_verify_projects"
+    },
+    "4c1ddb2": {
+      "repo": "RitOnchain/awesome-claude-trading",
+      "sha": "4c1ddb2f9cc33f467e179cd5efd3461968863919",
+      "short_sha": "4c1ddb2",
+      "message": "",
+      "files": [],
+      "verified_via": "deep_verify_projects"
+    },
+    "c170cf1": {
+      "repo": "ZhuLinsen/daily_stock_analysis",
+      "sha": "c170cf1fdf4e187b01f6a11aa92bde2d778de99f",
+      "short_sha": "c170cf1",
+      "message": "",
+      "files": [],
+      "verified_via": "deep_verify_projects"
+    },
+    "b09980e": {
+      "repo": "rkilchmn/tradingview-control-mcp",
+      "sha": "b09980e72c2d7e94642ca21575568027f24900d2",
+      "short_sha": "b09980e",
+      "message": "",
+      "files": [],
+      "verified_via": "deep_verify_projects"
+    },
+    "898ccd3": {
+      "repo": "atilaahmettaner/tradingview-mcp",
+      "sha": "898ccd33fcefedd9df80b4bc111e35a81adc8938",
+      "short_sha": "898ccd3",
+      "message": "",
+      "files": [],
+      "verified_via": "deep_verify_projects"
+    },
+    "eb116bc": {
+      "repo": "anthonyjohn17/tradingview-mcp",
+      "sha": "eb116bc0834c0ce56a8475796041635123669ddb",
+      "short_sha": "eb116bc",
+      "message": "",
+      "files": [],
+      "verified_via": "deep_verify_projects"
+    },
+    "dfb2a2f": {
+      "repo": "francomascareloai/EA_SCALPER_XAUUSD",
+      "sha": "dfb2a2f8b06ff8407359f05b52a18bb7ed95e777",
+      "short_sha": "dfb2a2f",
+      "message": "",
+      "files": [],
+      "verified_via": "deep_verify_projects"
+    },
+    "817d401": {
+      "repo": "Qoyyuum/mcp-metatrader5-server",
+      "sha": "817d4019621769f34f76ee522dae19f730fde2a1",
+      "short_sha": "817d401",
+      "message": "",
+      "files": [],
+      "verified_via": "deep_verify_projects"
+    },
+    "1b62fd6": {
+      "repo": "joshyattridge/smart-money-concepts",
+      "sha": "1b62fd6c41e1f508e7ed76831a039fa4c82d42f6",
+      "short_sha": "1b62fd6",
+      "message": "",
+      "files": [],
+      "verified_via": "deep_verify_projects"
+    },
+    "adac2f9": {
+      "repo": "BAKOME-Hub/BAKOMEGoldScalper",
+      "sha": "adac2f9b1ed606954edb8d6eaa898368adb1157a",
+      "short_sha": "adac2f9",
+      "message": "",
+      "files": [],
+      "verified_via": "deep_verify_projects"
+    },
+    "ca2e261": {
+      "repo": "kernc/backtesting.py",
+      "sha": "ca2e2611621e472542ba90f7243a1fa06a7d7108",
+      "short_sha": "ca2e261",
+      "message": "",
+      "files": [],
+      "verified_via": "deep_verify_projects"
+    },
+    "c75f763": {
+      "repo": "thinh-vu/vnstock",
+      "sha": "c75f763cd9f4d89fbf68e691936173815eeebfce",
+      "short_sha": "c75f763",
+      "message": "",
+      "files": [],
+      "verified_via": "deep_verify_projects"
+    },
+    "6ecd01e": {
+      "repo": "vnstock-hq/vnstock-open-api",
+      "sha": "6ecd01eba8aa9571be157218aae654183a584e98",
+      "short_sha": "6ecd01e",
+      "message": "",
+      "files": [],
+      "verified_via": "deep_verify_projects"
+    },
+    "23d5129": {
+      "repo": "vnstock-hq/vnstock_chart",
+      "sha": "23d5129758b18e26540d8d196568cb8d63815319",
+      "short_sha": "23d5129",
+      "message": "",
+      "files": [],
+      "verified_via": "deep_verify_projects"
+    },
+    "9705d86": {
+      "repo": "phamdinhkhanh/vnquant",
+      "sha": "9705d862d11c5adf09100a9a9036cb6420d4c3d3",
+      "short_sha": "9705d86",
+      "message": "",
+      "files": [],
+      "verified_via": "deep_verify_projects"
+    },
+    "f617ae7": {
+      "repo": "meth04/TradingAgent-VN",
+      "sha": "f617ae764aa0329befb194e04d4ad48dced7f7dd",
+      "short_sha": "f617ae7",
+      "message": "",
+      "files": [],
+      "verified_via": "deep_verify_projects"
+    },
+    "911d61f": {
+      "repo": "tradingview/lightweight-charts",
+      "sha": "911d61f93f2d9c24dad6f1329180c35e7b5650af",
+      "short_sha": "911d61f",
+      "message": "",
+      "files": [],
+      "verified_via": "deep_verify_projects"
+    },
+    "143b33c": {
+      "repo": "mksglu/context-mode",
+      "sha": "143b33c6246b1e2bc02766c5b774159471c64b53",
+      "short_sha": "143b33c",
+      "message": "",
+      "files": [],
+      "verified_via": "deep_verify_projects"
+    },
+    "9f06aa5": {
+      "repo": "hindsightai/hindsight",
+      "sha": "9f06aa5021425f6119b9d8c4c86fc9c4a0b4c2da",
+      "short_sha": "9f06aa5",
+      "message": "",
+      "files": [],
+      "verified_via": "deep_verify_projects"
+    },
+    "f5eab93": {
+      "repo": "Asymptote-Labs/agent-beacon",
+      "sha": "f5eab936c42df3323ac49f4350480b63fdfa0cd1",
+      "short_sha": "f5eab93",
+      "message": "",
+      "files": [],
+      "verified_via": "deep_verify_projects"
+    },
+    "eb4b42b": {
+      "repo": "mrnote-ai/MRNote",
+      "sha": "eb4b42b9a4d44eaf146837967b2236467e9f4846",
+      "short_sha": "eb4b42b",
+      "message": "",
+      "files": [],
+      "verified_via": "deep_verify_projects"
+    },
+    "6d64f9f": {
+      "repo": "ArnasDon/wacrm",
+      "sha": "6d64f9f7c475fa1b5244951e0d4fb31846afca81",
+      "short_sha": "6d64f9f",
+      "message": "",
+      "files": [],
+      "verified_via": "deep_verify_projects"
+    },
+    "34f5195": {
+      "repo": "HKUDS/CLI-Anything",
+      "sha": "34f519533bc175d2fe287ab8316b0dd99bb9cc43",
+      "short_sha": "34f5195",
+      "message": "",
+      "files": [],
+      "verified_via": "deep_verify_projects"
+    },
+    "3f420b6": {
+      "repo": "ferhatcore/claude-codex-project-os",
+      "sha": "3f420b6bfa81a2c0e0039cb8323bd55f42488c3e",
+      "short_sha": "3f420b6",
+      "message": "",
+      "files": [],
+      "verified_via": "deep_verify_projects"
+    },
+    "04f6df4": {
+      "repo": "JamesDimachkie/make-the-film",
+      "sha": "04f6df4952349a4f6a3abfb4e542f7e1d3817f78",
+      "short_sha": "04f6df4",
+      "message": "",
+      "files": [],
+      "verified_via": "deep_verify_projects"
+    },
+    "8ecb8f2": {
+      "repo": "n4ze3m/tiny-voca",
+      "sha": "8ecb8f250ef9a7fea00a885662b80053e9de81ed",
+      "short_sha": "8ecb8f2",
+      "message": "",
+      "files": [],
+      "verified_via": "deep_verify_projects"
+    },
+    "00723eb": {
+      "repo": "tiann/iDroid",
+      "sha": "00723ebd9c1112754a2df81d76e9a2e8581c97d4",
+      "short_sha": "00723eb",
+      "message": "",
+      "files": [],
+      "verified_via": "deep_verify_projects"
+    }
+  },
+  "pull_requests": {
+    "docling-project/docling#5683": {
+      "repo": "docling-project/docling",
+      "number": 5683,
+      "title": "fix(docx,xlsx,pptx): keep every level of multi-level chart categories",
+      "state": "closed",
+      "merged_at": "2026-12-04T16:23:28Z",
+      "merge_commit_sha": "a0bd0155522ad8d058d78a642f65b7fb4335a652",
+      "files_changed": [
+        "docling/backend/msexcel_backend.py",
+        "docling/backend/mspowerpoint_backend.py",
+        "docling/backend/msword_backend.py",
+        "docling/backend/utils/chartex.py",
+        "docling/backend/utils/charts.py",
+        "tests/test_backend_msexcel_charts.py",
+        "tests/test_backend_msword.py",
+        "tests/test_backend_pptx_charts.py"
+      ],
+      "verified_via": "github_api"
+    },
+    "docling-project/docling#5652": {
+      "repo": "docling-project/docling",
+      "number": 5652,
+      "title": "fix(msword): load .docm, .dotx and .dotm instead of failing before extraction",
+      "state": "closed",
+      "merged_at": "2026-12-04T08:00:27Z",
+      "merge_commit_sha": "63524ccd3249a038abb61fbd86f479186bf79795",
+      "files_changed": [
+        "docling/backend/msword_backend.py",
+        "tests/test_backend_msword.py"
+      ],
+      "verified_via": "github_api"
+    }
+  },
+  "repo_files": {
+    "docling-project/docling:docling/backend/utils/charts.py": {
+      "exists": true,
+      "sha": "7706306b79050f7fb89f12f276bd538ca4520dd9",
+      "size": 12797,
+      "html_url": "https://github.com/docling-project/docling/blob/main/docling/backend/utils/charts.py"
+    },
+    "docling-project/docling:docling/backend/utils/chartex.py": {
+      "exists": true,
+      "sha": "4e42ee46a743895449fe60341200687da85ee8f5",
+      "size": 7717,
+      "html_url": "https://github.com/docling-project/docling/blob/main/docling/backend/utils/chartex.py"
+    },
+    "docling-project/docling:docling/backend/msword_backend.py": {
+      "exists": true,
+      "sha": "93e4802833edc62eb21765ce4fe661c6f33c5322",
+      "size": 236445,
+      "html_url": "https://github.com/docling-project/docling/blob/main/docling/backend/msword_backend.py"
+    },
+    "docling-project/docling:docling/backend/mspowerpoint_backend.py": {
+      "exists": true,
+      "sha": "5a57dc1611b78d199990c6822bb3365451f99326",
+      "size": 120759,
+      "html_url": "https://github.com/docling-project/docling/blob/main/docling/backend/mspowerpoint_backend.py"
+    },
+    "QwinkleTee/fastsh:src/runner_win.rs": {
+      "exists": true,
+      "size": 80991,
+      "html_url": "https://github.com/QwinkleTee/fastsh/blob/109cd1fe2f0fdee8998b4e9c1cd88846546b2f88/src/runner_win.rs",
+      "verified_via": "deep_verify_projects"
+    },
+    "KIvanow/sessionly:.sessionly/hook.sh": {
+      "exists": true,
+      "size": 5550,
+      "html_url": "https://github.com/KIvanow/sessionly/blob/2852b163dfb9e4f1d922fed0967581391fbcad73/.sessionly/hook.sh",
+      "verified_via": "deep_verify_projects"
+    },
+    "QwinkleTee/fastsh:src/digest.rs": {
+      "exists": true,
+      "size": 125459,
+      "html_url": "https://github.com/QwinkleTee/fastsh/blob/109cd1fe2f0fdee8998b4e9c1cd88846546b2f88/src/digest.rs",
+      "verified_via": "deep_verify_projects"
+    },
+    "QwinkleTee/fastsh:src/shell/batch.rs": {
+      "exists": true,
+      "size": 14680,
+      "html_url": "https://github.com/QwinkleTee/fastsh/blob/109cd1fe2f0fdee8998b4e9c1cd88846546b2f88/src/shell/batch.rs",
+      "verified_via": "deep_verify_projects"
+    },
+    "QwinkleTee/fastsh:src/shell/fence.rs": {
+      "exists": true,
+      "size": 8800,
+      "html_url": "https://github.com/QwinkleTee/fastsh/blob/109cd1fe2f0fdee8998b4e9c1cd88846546b2f88/src/shell/fence.rs",
+      "verified_via": "deep_verify_projects"
+    },
+    "KIvanow/sessionly:action/src/lines.mjs": {
+      "exists": true,
+      "size": 2790,
+      "html_url": "https://github.com/KIvanow/sessionly/blob/2852b163dfb9e4f1d922fed0967581391fbcad73/action/src/lines.mjs",
+      "verified_via": "deep_verify_projects"
+    },
+    "KIvanow/sessionly:crates/sessionly/Cargo.toml": {
+      "exists": true,
+      "size": 1116,
+      "html_url": "https://github.com/KIvanow/sessionly/blob/2852b163dfb9e4f1d922fed0967581391fbcad73/crates/sessionly/Cargo.toml",
+      "verified_via": "deep_verify_projects"
+    },
+    "cursor/plugins:advisor/skills/advisor/SKILL.md": {
+      "exists": true,
+      "size": 10320,
+      "html_url": "https://github.com/cursor/plugins/blob/848dd7c4ce57b59a2a505ff9e2a972218e5d4389/advisor/skills/advisor/SKILL.md",
+      "verified_via": "deep_verify_projects"
+    },
+    "cursor/plugins:cli-for-agent/LICENSE": {
+      "exists": true,
+      "size": 1063,
+      "html_url": "https://github.com/cursor/plugins/blob/848dd7c4ce57b59a2a505ff9e2a972218e5d4389/cli-for-agent/LICENSE",
+      "verified_via": "deep_verify_projects"
+    },
+    "cursor/plugins:cli-for-agent/skills/cli-for-agents/SKILL.md": {
+      "exists": true,
+      "size": 3314,
+      "html_url": "https://github.com/cursor/plugins/blob/848dd7c4ce57b59a2a505ff9e2a972218e5d4389/cli-for-agent/skills/cli-for-agents/SKILL.md",
+      "verified_via": "deep_verify_projects"
+    },
+    "cursor/plugins:continual-learning/LICENSE": {
+      "exists": true,
+      "size": 1063,
+      "html_url": "https://github.com/cursor/plugins/blob/848dd7c4ce57b59a2a505ff9e2a972218e5d4389/continual-learning/LICENSE",
+      "verified_via": "deep_verify_projects"
+    },
+    "cursor/plugins:continual-learning/hooks/continual-learning-stop.ts": {
+      "exists": true,
+      "size": 7813,
+      "html_url": "https://github.com/cursor/plugins/blob/848dd7c4ce57b59a2a505ff9e2a972218e5d4389/continual-learning/hooks/continual-learning-stop.ts",
+      "verified_via": "deep_verify_projects"
+    },
+    "cursor/plugins:continual-learning/skills/continual-learning/SKILL.md": {
+      "exists": true,
+      "size": 634,
+      "html_url": "https://github.com/cursor/plugins/blob/848dd7c4ce57b59a2a505ff9e2a972218e5d4389/continual-learning/skills/continual-learning/SKILL.md",
+      "verified_via": "deep_verify_projects"
+    },
+    "igorsyrbu/openboard:core/src/agent.rs": {
+      "exists": true,
+      "size": 43761,
+      "html_url": "https://github.com/igorsyrbu/openboard/blob/9a979fd879a31b462f17483ea90ca38375fbfa5a/core/src/agent.rs",
+      "verified_via": "deep_verify_projects"
+    },
+    "obsidianmd/obsidian-skills:plugins/obsidian/skills/defuddle/SKILL.md": {
+      "exists": true,
+      "size": 1103,
+      "html_url": "https://github.com/obsidianmd/obsidian-skills/blob/9c9560a870fd490b0e1a847f2c8401a50e2d931d/plugins/obsidian/skills/defuddle/SKILL.md",
+      "verified_via": "deep_verify_projects"
+    },
+    "Belluxx/sharp-search:src/fetch.py": {
+      "exists": true,
+      "size": 16396,
+      "html_url": "https://github.com/Belluxx/sharp-search/blob/980a0d14e5bada254743cfad71337309f6163b83/src/fetch.py",
+      "verified_via": "deep_verify_projects"
+    },
+    "mksglu/context-mode:e2e/checks/gate-layers.mjs": {
+      "exists": true,
+      "size": 2802,
+      "html_url": "https://github.com/mksglu/context-mode/blob/143b33c6246b1e2bc02766c5b774159471c64b53/e2e/checks/gate-layers.mjs",
+      "verified_via": "deep_verify_projects"
+    },
+    "mksglu/context-mode:tests/0002-store.test.mjs": {
+      "exists": true,
+      "size": 67541,
+      "html_url": "https://github.com/mksglu/context-mode/blob/143b33c6246b1e2bc02766c5b774159471c64b53/tests/0002-store.test.mjs",
+      "verified_via": "deep_verify_projects"
+    },
+    "mksglu/context-mode:tests/0008-enforcement.test.mjs": {
+      "exists": true,
+      "size": 103817,
+      "html_url": "https://github.com/mksglu/context-mode/blob/143b33c6246b1e2bc02766c5b774159471c64b53/tests/0008-enforcement.test.mjs",
+      "verified_via": "deep_verify_projects"
+    },
+    "hindsightai/hindsight:hindsight-api-slim/hindsight_api/_pg_search.py": {
+      "exists": true,
+      "size": 3048,
+      "html_url": "https://github.com/hindsightai/hindsight/blob/9f06aa5021425f6119b9d8c4c86fc9c4a0b4c2da/hindsight-api-slim/hindsight_api/_pg_search.py",
+      "verified_via": "deep_verify_projects"
+    },
+    "hindsightai/hindsight:hindsight-api-slim/hindsight_api/_text_search.py": {
+      "exists": true,
+      "size": 2192,
+      "html_url": "https://github.com/hindsightai/hindsight/blob/9f06aa5021425f6119b9d8c4c86fc9c4a0b4c2da/hindsight-api-slim/hindsight_api/_text_search.py",
+      "verified_via": "deep_verify_projects"
+    },
+    "Asymptote-Labs/agent-beacon:agent-skills/skills/beacon-memory-distill/SKILL.md": {
+      "exists": true,
+      "size": 15634,
+      "html_url": "https://github.com/Asymptote-Labs/agent-beacon/blob/f5eab936c42df3323ac49f4350480b63fdfa0cd1/agent-skills/skills/beacon-memory-distill/SKILL.md",
+      "verified_via": "deep_verify_projects"
+    },
+    "Asymptote-Labs/agent-beacon:beacon-sandbox/check/invariants.go": {
+      "exists": true,
+      "size": 17278,
+      "html_url": "https://github.com/Asymptote-Labs/agent-beacon/blob/f5eab936c42df3323ac49f4350480b63fdfa0cd1/beacon-sandbox/check/invariants.go",
+      "verified_via": "deep_verify_projects"
+    },
+    "Asymptote-Labs/agent-beacon:beacon-sandbox/hostguard/hostguard.go": {
+      "exists": true,
+      "size": 12985,
+      "html_url": "https://github.com/Asymptote-Labs/agent-beacon/blob/f5eab936c42df3323ac49f4350480b63fdfa0cd1/beacon-sandbox/hostguard/hostguard.go",
+      "verified_via": "deep_verify_projects"
+    },
+    "mrnote-ai/MRNote:apps/desktop/src/classic/process-guards.ts": {
+      "exists": true,
+      "size": 3261,
+      "html_url": "https://github.com/mrnote-ai/MRNote/blob/eb4b42b9a4d44eaf146837967b2236467e9f4846/apps/desktop/src/classic/process-guards.ts",
+      "verified_via": "deep_verify_projects"
+    },
+    "mrnote-ai/MRNote:apps/mcp/test/contract.test.ts": {
+      "exists": true,
+      "size": 16828,
+      "html_url": "https://github.com/mrnote-ai/MRNote/blob/eb4b42b9a4d44eaf146837967b2236467e9f4846/apps/mcp/test/contract.test.ts",
+      "verified_via": "deep_verify_projects"
+    },
+    "ArnasDon/wacrm:mcp-server/src/tools/index.ts": {
+      "exists": true,
+      "size": 1030,
+      "html_url": "https://github.com/ArnasDon/wacrm/blob/6d64f9f7c475fa1b5244951e0d4fb31846afca81/mcp-server/src/tools/index.ts",
+      "verified_via": "deep_verify_projects"
+    },
+    "ArnasDon/wacrm:mcp-server/src/tools/write.ts": {
+      "exists": true,
+      "size": 4542,
+      "html_url": "https://github.com/ArnasDon/wacrm/blob/6d64f9f7c475fa1b5244951e0d4fb31846afca81/mcp-server/src/tools/write.ts",
+      "verified_via": "deep_verify_projects"
+    },
+    "ferhatcore/claude-codex-project-os:scripts/check.mjs": {
+      "exists": true,
+      "size": 8130,
+      "html_url": "https://github.com/ferhatcore/claude-codex-project-os/blob/3f420b6bfa81a2c0e0039cb8323bd55f42488c3e/scripts/check.mjs",
+      "verified_via": "deep_verify_projects"
+    },
+    "ferhatcore/claude-codex-project-os:templates/runtimes/claude/.claude/skills/project-os-qa/SKILL.md": {
+      "exists": true,
+      "size": 725,
+      "html_url": "https://github.com/ferhatcore/claude-codex-project-os/blob/3f420b6bfa81a2c0e0039cb8323bd55f42488c3e/templates/runtimes/claude/.claude/skills/project-os-qa/SKILL.md",
+      "verified_via": "deep_verify_projects"
+    },
+    "JamesDimachkie/make-the-film:skills/make-the-film/SKILL.md": {
+      "exists": true,
+      "size": 5409,
+      "html_url": "https://github.com/JamesDimachkie/make-the-film/blob/04f6df4952349a4f6a3abfb4e542f7e1d3817f78/skills/make-the-film/SKILL.md",
+      "verified_via": "deep_verify_projects"
+    },
+    "n4ze3m/tiny-voca:js/tiny-voca.js": {
+      "exists": true,
+      "size": 21254,
+      "html_url": "https://github.com/n4ze3m/tiny-voca/blob/8ecb8f250ef9a7fea00a885662b80053e9de81ed/js/tiny-voca.js",
+      "verified_via": "deep_verify_projects"
+    },
+    "n4ze3m/tiny-voca:src/tiny_voca/infer.py": {
+      "exists": true,
+      "size": 10213,
+      "html_url": "https://github.com/n4ze3m/tiny-voca/blob/8ecb8f250ef9a7fea00a885662b80053e9de81ed/src/tiny_voca/infer.py",
+      "verified_via": "deep_verify_projects"
+    },
+    "tiann/iDroid:kernel/main.cpp": {
+      "exists": true,
+      "size": 6430,
+      "html_url": "https://github.com/tiann/iDroid/blob/00723ebd9c1112754a2df81d76e9a2e8581c97d4/kernel/main.cpp",
+      "verified_via": "deep_verify_projects"
+    },
+    "HKUDS/CLI-Anything:3MF/agent-harness/cli_anything/threemf/core/repair.py": {
+      "exists": true,
+      "size": 8291,
+      "html_url": "https://github.com/HKUDS/CLI-Anything/blob/34f519533bc175d2fe287ab8316b0dd99bb9cc43/3MF/agent-harness/cli_anything/threemf/core/repair.py",
+      "verified_via": "deep_verify_projects"
+    },
+    "mksglu/context-mode:src/core/policy/decide.ts": {
+      "exists": true,
+      "size": 21368,
+      "html_url": "https://github.com/mksglu/context-mode/blob/143b33c6246b1e2bc02766c5b774159471c64b53/src/core/policy/decide.ts",
+      "verified_via": "deep_verify_projects"
+    },
+    "mksglu/context-mode:src/core/tools/search.ts": {
+      "exists": true,
+      "size": 31865,
+      "html_url": "https://github.com/mksglu/context-mode/blob/143b33c6246b1e2bc02766c5b774159471c64b53/src/core/tools/search.ts",
+      "verified_via": "deep_verify_projects"
+    },
+    "mrnote-ai/MRNote:apps/mcp/src/server.ts": {
+      "exists": true,
+      "size": 29883,
+      "html_url": "https://github.com/mrnote-ai/MRNote/blob/eb4b42b9a4d44eaf146837967b2236467e9f4846/apps/mcp/src/server.ts",
+      "verified_via": "deep_verify_projects"
+    },
+    "ArnasDon/wacrm:mcp-server/src/tools/read.ts": {
+      "exists": true,
+      "size": 5078,
+      "html_url": "https://github.com/ArnasDon/wacrm/blob/6d64f9f7c475fa1b5244951e0d4fb31846afca81/mcp-server/src/tools/read.ts",
+      "verified_via": "deep_verify_projects"
+    },
+    "ArnasDon/wacrm:src/app/api/ai/knowledge/route.ts": {
+      "exists": true,
+      "size": 3804,
+      "html_url": "https://github.com/ArnasDon/wacrm/blob/6d64f9f7c475fa1b5244951e0d4fb31846afca81/src/app/api/ai/knowledge/route.ts",
+      "verified_via": "deep_verify_projects"
+    }
+  },
+  "repos": {
+    "QuantGeekDev/awesome-ai-archviz": {
+      "full_name": "QuantGeekDev/awesome-ai-archviz",
+      "url": "https://github.com/QuantGeekDev/awesome-ai-archviz",
+      "stars": 141,
+      "license": "CC0-1.0",
+      "verified_via": "github_api"
+    },
+    "docling-project/docling": {
+      "full_name": "docling-project/docling",
+      "url": "https://github.com/docling-project/docling",
+      "stars": 71610,
+      "license": "MIT",
+      "verified_via": "github_api"
+    },
+    "larpcity/larp": {
+      "full_name": "larpcity/larp",
+      "url": "https://github.com/larpcity/larp",
+      "stars": 10422,
+      "license": "GPL-3.0",
+      "verified_via": "github_api"
+    },
+    "tanishqbhattad/rhino-mcp": {
+      "full_name": "tanishqbhattad/rhino-mcp",
+      "url": "https://github.com/tanishqbhattad/rhino-mcp",
+      "stars": 40,
+      "license": "MIT",
+      "verified_via": "github_api"
+    },
+    "QwinkleTee/fastsh": {
+      "full_name": "QwinkleTee/fastsh",
+      "url": "https://github.com/QwinkleTee/fastsh",
+      "stars": 853,
+      "license": "MIT",
+      "verified_via": "deep_verify_projects"
+    },
+    "KIvanow/sessionly": {
+      "full_name": "KIvanow/sessionly",
+      "url": "https://github.com/KIvanow/sessionly",
+      "stars": 279,
+      "license": "Apache-2.0",
+      "verified_via": "deep_verify_projects"
+    },
+    "cursor/plugins": {
+      "full_name": "cursor/plugins",
+      "url": "https://github.com/cursor/plugins",
+      "stars": 22553,
+      "license": "Unknown",
+      "verified_via": "deep_verify_projects"
+    },
+    "ChromeDevTools/chrome-devtools-mcp": {
+      "full_name": "ChromeDevTools/chrome-devtools-mcp",
+      "url": "https://github.com/ChromeDevTools/chrome-devtools-mcp",
+      "stars": 62246,
+      "license": "Apache-2.0",
+      "verified_via": "deep_verify_projects"
+    },
+    "obsidianmd/obsidian-skills": {
+      "full_name": "obsidianmd/obsidian-skills",
+      "url": "https://github.com/obsidianmd/obsidian-skills",
+      "stars": 57412,
+      "license": "MIT",
+      "verified_via": "deep_verify_projects"
+    },
+    "igorsyrbu/openboard": {
+      "full_name": "igorsyrbu/openboard",
+      "url": "https://github.com/igorsyrbu/openboard",
+      "stars": 424,
+      "license": "MIT",
+      "verified_via": "deep_verify_projects"
+    },
+    "replit/datacat": {
+      "full_name": "replit/datacat",
+      "url": "https://github.com/replit/datacat",
+      "stars": 721,
+      "license": "Apache-2.0",
+      "verified_via": "deep_verify_projects"
+    },
+    "ersinkoc/AI-Video-Factory": {
+      "full_name": "ersinkoc/AI-Video-Factory",
+      "url": "https://github.com/ersinkoc/AI-Video-Factory",
+      "stars": 855,
+      "license": "MIT",
+      "verified_via": "deep_verify_projects"
+    },
+    "MrTangLuyao/sniplite": {
+      "full_name": "MrTangLuyao/sniplite",
+      "url": "https://github.com/MrTangLuyao/sniplite",
+      "stars": 827,
+      "license": "MIT",
+      "verified_via": "deep_verify_projects"
+    },
+    "Belluxx/sharp-search": {
+      "full_name": "Belluxx/sharp-search",
+      "url": "https://github.com/Belluxx/sharp-search",
+      "stars": 995,
+      "license": "MIT",
+      "verified_via": "deep_verify_projects"
+    },
+    "tradermonty/claude-trading-skills": {
+      "full_name": "tradermonty/claude-trading-skills",
+      "url": "https://github.com/tradermonty/claude-trading-skills",
+      "stars": 10296,
+      "license": "Unknown",
+      "verified_via": "deep_verify_projects"
+    },
+    "RitOnchain/awesome-claude-trading": {
+      "full_name": "RitOnchain/awesome-claude-trading",
+      "url": "https://github.com/RitOnchain/awesome-claude-trading",
+      "stars": 702,
+      "license": "NOASSERTION",
+      "verified_via": "deep_verify_projects"
+    },
+    "ZhuLinsen/daily_stock_analysis": {
+      "full_name": "ZhuLinsen/daily_stock_analysis",
+      "url": "https://github.com/ZhuLinsen/daily_stock_analysis",
+      "stars": 76892,
+      "license": "Unknown",
+      "verified_via": "deep_verify_projects"
+    },
+    "tradesdontlie/tradingview-mcp": {
+      "full_name": "tradesdontlie/tradingview-mcp",
+      "url": "https://github.com/tradesdontlie/tradingview-mcp",
+      "stars": 0,
+      "license": "Unknown",
+      "verified_via": "deep_verify_projects"
+    },
+    "rkilchmn/tradingview-control-mcp": {
+      "full_name": "rkilchmn/tradingview-control-mcp",
+      "url": "https://github.com/rkilchmn/tradingview-control-mcp",
+      "stars": 1,
+      "license": "Unknown",
+      "verified_via": "deep_verify_projects"
+    },
+    "atilaahmettaner/tradingview-mcp": {
+      "full_name": "atilaahmettaner/tradingview-mcp",
+      "url": "https://github.com/atilaahmettaner/tradingview-mcp",
+      "stars": 5394,
+      "license": "MIT",
+      "verified_via": "deep_verify_projects"
+    },
+    "daviddme/tradingview-indicator-search-mcp-server": {
+      "full_name": "daviddme/tradingview-indicator-search-mcp-server",
+      "url": "https://github.com/daviddme/tradingview-indicator-search-mcp-server",
+      "stars": 0,
+      "license": "Unknown",
+      "verified_via": "deep_verify_projects"
+    },
+    "anthonyjohn17/tradingview-mcp": {
+      "full_name": "anthonyjohn17/tradingview-mcp",
+      "url": "https://github.com/anthonyjohn17/tradingview-mcp",
+      "stars": 0,
+      "license": "Unknown",
+      "verified_via": "deep_verify_projects"
+    },
+    "francomascareloai/EA_SCALPER_XAUUSD": {
+      "full_name": "francomascareloai/EA_SCALPER_XAUUSD",
+      "url": "https://github.com/francomascareloai/EA_SCALPER_XAUUSD",
+      "stars": 329,
+      "license": "NOASSERTION",
+      "verified_via": "deep_verify_projects"
+    },
+    "Qoyyuum/mcp-metatrader5-server": {
+      "full_name": "Qoyyuum/mcp-metatrader5-server",
+      "url": "https://github.com/Qoyyuum/mcp-metatrader5-server",
+      "stars": 253,
+      "license": "Unknown",
+      "verified_via": "deep_verify_projects"
+    },
+    "joshyattridge/smart-money-concepts": {
+      "full_name": "joshyattridge/smart-money-concepts",
+      "url": "https://github.com/joshyattridge/smart-money-concepts",
+      "stars": 2334,
+      "license": "MIT",
+      "verified_via": "deep_verify_projects"
+    },
+    "BAKOME-Hub/BAKOMEGoldScalper": {
+      "full_name": "BAKOME-Hub/BAKOMEGoldScalper",
+      "url": "https://github.com/BAKOME-Hub/BAKOMEGoldScalper",
+      "stars": 50,
+      "license": "MIT",
+      "verified_via": "deep_verify_projects"
+    },
+    "kernc/backtesting.py": {
+      "full_name": "kernc/backtesting.py",
+      "url": "https://github.com/kernc/backtesting.py",
+      "stars": 9380,
+      "license": "AGPL-3.0",
+      "verified_via": "deep_verify_projects"
+    },
+    "thinh-vu/vnstock": {
+      "full_name": "thinh-vu/vnstock",
+      "url": "https://github.com/thinh-vu/vnstock",
+      "stars": 1425,
+      "license": "NOASSERTION",
+      "verified_via": "deep_verify_projects"
+    },
+    "vnstock-hq/vnstock-open-api": {
+      "full_name": "vnstock-hq/vnstock-open-api",
+      "url": "https://github.com/vnstock-hq/vnstock-open-api",
+      "stars": 2,
+      "license": "NOASSERTION",
+      "verified_via": "deep_verify_projects"
+    },
+    "vnstock-hq/vnstock_chart": {
+      "full_name": "vnstock-hq/vnstock_chart",
+      "url": "https://github.com/vnstock-hq/vnstock_chart",
+      "stars": 11,
+      "license": "MIT",
+      "verified_via": "deep_verify_projects"
+    },
+    "phamdinhkhanh/vnquant": {
+      "full_name": "phamdinhkhanh/vnquant",
+      "url": "https://github.com/phamdinhkhanh/vnquant",
+      "stars": 486,
+      "license": "Unknown",
+      "verified_via": "deep_verify_projects"
+    },
+    "meth04/TradingAgent-VN": {
+      "full_name": "meth04/TradingAgent-VN",
+      "url": "https://github.com/meth04/TradingAgent-VN",
+      "stars": 30,
+      "license": "Apache-2.0",
+      "verified_via": "deep_verify_projects"
+    },
+    "tradingview/lightweight-charts": {
+      "full_name": "tradingview/lightweight-charts",
+      "url": "https://github.com/tradingview/lightweight-charts",
+      "stars": 18188,
+      "license": "Apache-2.0",
+      "verified_via": "deep_verify_projects"
+    },
+    "mksglu/context-mode": {
+      "full_name": "mksglu/context-mode",
+      "url": "https://github.com/mksglu/context-mode",
+      "stars": 35400,
+      "license": "NOASSERTION",
+      "verified_via": "deep_verify_projects"
+    },
+    "hindsightai/hindsight": {
+      "full_name": "hindsightai/hindsight",
+      "url": "https://github.com/hindsightai/hindsight",
+      "stars": 68359,
+      "license": "MIT",
+      "verified_via": "deep_verify_projects"
+    },
+    "Asymptote-Labs/agent-beacon": {
+      "full_name": "Asymptote-Labs/agent-beacon",
+      "url": "https://github.com/Asymptote-Labs/agent-beacon",
+      "stars": 4354,
+      "license": "MIT",
+      "verified_via": "deep_verify_projects"
+    },
+    "mrnote-ai/MRNote": {
+      "full_name": "mrnote-ai/MRNote",
+      "url": "https://github.com/mrnote-ai/MRNote",
+      "stars": 1187,
+      "license": "AGPL-3.0",
+      "verified_via": "deep_verify_projects"
+    },
+    "ArnasDon/wacrm": {
+      "full_name": "ArnasDon/wacrm",
+      "url": "https://github.com/ArnasDon/wacrm",
+      "stars": 4109,
+      "license": "MIT",
+      "verified_via": "deep_verify_projects"
+    },
+    "HKUDS/CLI-Anything": {
+      "full_name": "HKUDS/CLI-Anything",
+      "url": "https://github.com/HKUDS/CLI-Anything",
+      "stars": 72232,
+      "license": "Apache-2.0",
+      "verified_via": "deep_verify_projects"
+    },
+    "ferhatcore/claude-codex-project-os": {
+      "full_name": "ferhatcore/claude-codex-project-os",
+      "url": "https://github.com/ferhatcore/claude-codex-project-os",
+      "stars": 131,
+      "license": "MIT",
+      "verified_via": "deep_verify_projects"
+    },
+    "JamesDimachkie/make-the-film": {
+      "full_name": "JamesDimachkie/make-the-film",
+      "url": "https://github.com/JamesDimachkie/make-the-film",
+      "stars": 746,
+      "license": "Apache-2.0",
+      "verified_via": "deep_verify_projects"
+    },
+    "n4ze3m/tiny-voca": {
+      "full_name": "n4ze3m/tiny-voca",
+      "url": "https://github.com/n4ze3m/tiny-voca",
+      "stars": 1015,
+      "license": "Apache-2.0",
+      "verified_via": "deep_verify_projects"
+    },
+    "tiann/iDroid": {
+      "full_name": "tiann/iDroid",
+      "url": "https://github.com/tiann/iDroid",
+      "stars": 1483,
+      "license": "GPL-3.0",
+      "verified_via": "deep_verify_projects"
+    },
+    "bruceblay/materia-ui": {
+      "full_name": "bruceblay/materia-ui",
+      "url": "https://github.com/bruceblay/materia-ui",
+      "stars": 647,
+      "license": "MIT",
+      "verified_via": "github_api"
+    }
+  }
+}

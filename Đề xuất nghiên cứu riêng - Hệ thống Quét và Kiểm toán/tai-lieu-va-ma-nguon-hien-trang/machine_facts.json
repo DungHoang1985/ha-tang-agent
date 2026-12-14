@@ -1,0 +1,27 @@
+{
+  "captured_at_utc": "2026-12-10T01:06:53+00:00",
+  "os": "Windows-11-10.0.26300-SP0",
+  "machine": "AMD64",
+  "total_system_ram_gb": 15.68,
+  "gpus": [
+    {
+      "name": "MuMuPlayer Virtual Display Adapter",
+      "adapter_ram_bytes": 0,
+      "adapter_ram_gb": 0.0,
+      "driver_version": "22.3.52.447"
+    },
+    {
+      "name": "Intel(R) Iris(R) Xe Graphics",
+      "adapter_ram_bytes": 2147479552,
+      "adapter_ram_gb": 2.0,
+      "driver_version": "32.0.101.7084"
+    },
+    {
+      "name": "NVIDIA GeForce RTX 2050",
+      "adapter_ram_bytes": 4293918720,
+      "adapter_ram_gb": 4.0,
+      "driver_version": "32.0.16.1742"
+    }
+  ],
+  "max_dedicated_vram_gb": 4.0
+}

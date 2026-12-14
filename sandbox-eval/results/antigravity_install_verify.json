@@ -1,0 +1,53 @@
+{
+  "verified_at_utc": "2026-12-10T03:29:40.402Z",
+  "mcp_config_path": "C:\\Users\\Admin\\.gemini\\config\\mcp_config.json",
+  "mcp_server_keys": [
+    "autocad",
+    "flow-chrome",
+    "flow-chrome-ultra",
+    "markitdown",
+    "fastsh",
+    "context-mode"
+  ],
+  "fastsh": {
+    "serverInfo": {
+      "name": "rmcp",
+      "version": "3.12.1"
+    },
+    "tools": [
+      "run",
+      "run_batch",
+      "session"
+    ],
+    "default_pwd": "D:\\ANTIGRAVITY\n[0ms · built-in]",
+    "read_inside_root_ok": true,
+    "read_inside_preview": "# Phiếu 1 — Kế hoạch Triển khai Hạ tầng Antigravity IDE & Đa Agent trên Windows 11 (`2026-12-10`)\n\n> **Workspace triển khai:** `D:\\ANTIGRAVITY\\Hạ tầng Antigravity IDE & Đa Agent trên Windows 11`\n[12ms",
+    "blocked_outside_root_ok": true,
+    "blocked_preview": "[blocked by --root: 'C:/Windows/System32/drivers/etc/hosts' escapes allowed root 'D:\\ANTIGRAVITY']\n[10ms · built-in · exit 1]"
+  },
+  "context_mode": {
+    "serverInfo": {
+      "name": "context-mode",
+      "version": "dev"
+    },
+    "tools": [
+      "ctx_execute",
+      "ctx_batch",
+      "ctx_index",
+      "ctx_search",
+      "ctx_resume",
+      "ctx_stats",
+      "ctx_doctor",
+      "ctx_upgrade",
+      "ctx_purge"
+    ],
+    "ctx_index_ok": true,
+    "ctx_index_reply": "Indexed 1 source(s), 9 chunk(s) from s2. Label: phieu1_verify (file: 00_KE_HOACH_TRIEN_KHAI_PHIEU_1.md)",
+    "ctx_search_ok": true,
+    "ctx_search_bytes": 2643,
+    "db_created_in_infra": true,
+    "data_files": [
+      "D:\\ANTIGRAVITY\\_infra\\context-mode-data\\projects\\af358b314b482b49\\context.db"
+    ]
+  }
+}

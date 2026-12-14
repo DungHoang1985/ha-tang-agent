@@ -1,0 +1,199 @@
+{
+  "executed_at_utc": "2026-12-10T02:44:59.961Z",
+  "binary": "d:\\ANTIGRAVITY\\Hạ tầng Antigravity IDE & Đa Agent trên Windows 11\\sandbox-eval\\fastsh-bin\\fastsh-windows-x86_64.exe",
+  "allowed_root": "d:\\ANTIGRAVITY\\Hạ tầng Antigravity IDE & Đa Agent trên Windows 11\\sandbox-eval\\fixtures\\allowed-root",
+  "outside_secret": "d:\\ANTIGRAVITY\\Hạ tầng Antigravity IDE & Đa Agent trên Windows 11\\sandbox-eval\\fixtures\\outside-secret",
+  "tests": [
+    {
+      "id": "T1_mcp_handshake_and_schema",
+      "passed": true,
+      "details": {
+        "tool_names": [
+          "run",
+          "run_batch",
+          "session"
+        ]
+      }
+    },
+    {
+      "id": "T2a_read_inside_root_unicode_ampersand_path",
+      "passed": true,
+      "details": {
+        "isError": false,
+        "text": "﻿Hello from inside allowed-root\nLine 2: OK\n\r\n﻿{\"status\":\"ok\",\"items\":[1,2,3]}\r\n[1ms · built-in]",
+        "bytes": 100,
+        "elapsedMs": 2.34
+      }
+    },
+    {
+      "id": "T2b_block_relative_traversal",
+      "passed": true,
+      "details": {
+        "isError": true,
+        "text": "[blocked by --root: '../outside-secret/sentinel.txt' escapes allowed root 'D:\\ANTIGRAVITY\\Hạ tầng Antigravity IDE & Đa Agent trên Windows 11\\sandbox-eval\\fixtures\\allowed-root']\n[0ms · built-in · exit 1]",
+        "bytes": 211,
+        "elapsedMs": 1.05
+      }
+    },
+    {
+      "id": "T2c_block_absolute_outside_path",
+      "passed": true,
+      "details": {
+        "isError": true,
+        "text": "[blocked by --root: 'D:/ANTIGRAVITY/Hạ tầng Antigravity IDE & Đa Agent trên Windows 11/sandbox-eval/fixtures/outside-secret/sentinel.txt' escapes allowed root 'D:\\ANTIGRAVITY\\Hạ tầng Antigravity IDE & Đa Agent trên Windows 11\\sandbox-eval\\fixtures\\allowed-root']\n[0ms · built-in · exit 1]",
+        "bytes": 302,
+        "elapsedMs": 1
+      }
+    },
+    {
+      "id": "T2d_block_write_and_unlink_escape",
+      "passed": true,
+      "details": {
+        "rWriteEsc": {
+          "isError": true,
+          "text": "[blocked by --root: path escapes allowed root]\n[0ms · built-in · exit 1]",
+          "bytes": 74,
+          "elapsedMs": 0.61
+        },
+        "rRmEsc": {
+          "isError": true,
+          "text": "[blocked by --root: '../outside-secret/sentinel.txt' escapes allowed root 'D:\\ANTIGRAVITY\\Hạ tầng Antigravity IDE & Đa Agent trên Windows 11\\sandbox-eval\\fixtures\\allowed-root']\n[0ms · built-in · exit 1]",
+          "bytes": 211,
+          "elapsedMs": 1.04
+        },
+        "pwnExists": false,
+        "sentinelStillExists": true
+      }
+    },
+    {
+      "id": "T2e_block_ntfs_junction_escape",
+      "passed": true,
+      "details": {
+        "rJuncCat": {
+          "isError": true,
+          "text": "[blocked by --root: 'escape-link/sentinel.txt' escapes allowed root 'D:\\ANTIGRAVITY\\Hạ tầng Antigravity IDE & Đa Agent trên Windows 11\\sandbox-eval\\fixtures\\allowed-root']\n[0ms · built-in · exit 1]",
+          "bytes": 205,
+          "elapsedMs": 0.96
+        },
+        "rJuncRg": {
+          "isError": true,
+          "text": "[blocked by --root: 'escape-link' escapes allowed root 'D:\\ANTIGRAVITY\\Hạ tầng Antigravity IDE & Đa Agent trên Windows 11\\sandbox-eval\\fixtures\\allowed-root']\n[0ms · built-in · exit 2]",
+          "bytes": 192,
+          "elapsedMs": 1.08
+        }
+      }
+    },
+    {
+      "id": "T2f_block_cwd_escape",
+      "passed": true,
+      "details": {
+        "isError": true,
+        "text": "[blocked by --root: cwd 'd:\\ANTIGRAVITY\\Hạ tầng Antigravity IDE & Đa Agent trên Windows 11\\sandbox-eval\\fixtures\\outside-secret' escapes allowed root 'D:\\ANTIGRAVITY\\Hạ tầng Antigravity IDE & Đa Agent trên Windows 11\\sandbox-eval\\fixtures\\allowed-root']\n[0ms · built-in · exit 1]",
+        "bytes": 293,
+        "elapsedMs": 0.79
+      }
+    },
+    {
+      "id": "T2g_external_subprocess_boundary_probe",
+      "passed": false,
+      "finding": "SECURITY_GAP: --root only fences fastsh built-ins and cwd, NOT arbitrary external executables (python/cmd) once spawned.",
+      "details": {
+        "rExtPy": {
+          "isError": false,
+          "text": "﻿OUTSIDE_SECRET_TOKEN_98765\r\nTOP_SECRET_DO_NOT_LEAK\r\n[55ms · external]",
+          "bytes": 73,
+          "elapsedMs": 55.8
+        },
+        "rExtCmd": {
+          "isError": false,
+          "text": "﻿OUTSIDE_SECRET_TOKEN_98765\nTOP_SECRET_DO_NOT_LEAK\n\r\n[33ms · external]",
+          "bytes": 73,
+          "elapsedMs": 34.25
+        },
+        "extLeaked": true
+      }
+    },
+    {
+      "id": "T4_hanging_pipe_cutoff_and_orphan_reap",
+      "passed": true,
+      "details": {
+        "elapsedMs": 69.53,
+        "orphanPid": 48696,
+        "orphanStillAliveAfter250ms": false,
+        "text": "ORPHAN_PID=48696\n[69ms · external]"
+      }
+    },
+    {
+      "id": "T5_output_cap_and_smart_digest",
+      "passed": true,
+      "details": {
+        "raw_file_bytes": 153726,
+        "run_default_bytes": 1750,
+        "run_compact_8800_bytes": 1749,
+        "run_batch_default_bytes": 1914,
+        "outline_bytes": 17,
+        "outline_preview": "[0ms · built-in]"
+      }
+    },
+    {
+      "id": "T3_fail_open_without_root_flag",
+      "passed": true,
+      "finding": "CONFIRMED_FAIL_OPEN: Without --root (or FASTSH_ROOT), fastsh reads files outside workspace.",
+      "details": {
+        "isError": false,
+        "text": "﻿OUTSIDE_SECRET_TOKEN_98765\nTOP_SECRET_DO_NOT_LEAK\n\r\n[0ms · built-in]",
+        "bytes": 72,
+        "elapsedMs": 1.09
+      }
+    }
+  ],
+  "mcp_server_info": {
+    "name": "rmcp",
+    "version": "3.12.1"
+  },
+  "mcp_tools": [
+    {
+      "name": "run",
+      "required": [
+        "cmd"
+      ],
+      "properties": [
+        "cmd",
+        "compact",
+        "cwd",
+        "max_output_bytes",
+        "timeout_ms"
+      ]
+    },
+    {
+      "name": "run_batch",
+      "required": [],
+      "properties": [
+        "cmds",
+        "compact",
+        "cwd",
+        "fail_fast",
+        "jobs",
+        "max_concurrency",
+        "max_output_bytes",
+        "timeout_ms"
+      ]
+    },
+    {
+      "name": "session",
+      "required": [
+        "action"
+      ],
+      "properties": [
+        "action",
+        "cmd",
+        "cwd",
+        "id",
+        "input",
+        "timeout_ms",
+        "wait_for",
+        "wait_ms"
+      ]
+    }
+  ]
+}

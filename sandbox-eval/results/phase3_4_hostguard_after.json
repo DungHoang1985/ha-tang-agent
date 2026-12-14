@@ -1,0 +1,77 @@
+{
+  "schemaVersion": 1,
+  "capturedAtUtc": "2026-12-10T11:05:51.922Z",
+  "platform": "win32",
+  "scope": "antigravity-ide-only",
+  "entries": [
+    {
+      "path": "C:\\Users\\Admin\\.gemini\\config\\mcp_config.json",
+      "mode": "watchFull"
+    },
+    {
+      "path": "C:\\Users\\Admin\\.gemini\\config\\hooks.json",
+      "mode": "watchFull"
+    },
+    {
+      "path": "C:\\Users\\Admin\\.gemini\\config\\config.json",
+      "mode": "watchFull"
+    },
+    {
+      "path": "C:\\Users\\Admin\\.gemini\\config\\rules\\user_system_preferences.md",
+      "mode": "watchFull"
+    },
+    {
+      "path": "D:\\ADD IN\\_luu-cuc-bo\\antigravity-nghien-cuu\\.agents\\hooks.json",
+      "mode": "watchFull"
+    },
+    {
+      "path": "C:\\Users\\Admin\\.gemini\\config\\plugins",
+      "mode": "watchEntries",
+      "keywords": [
+        "*"
+      ]
+    },
+    {
+      "path": "C:\\Users\\Admin\\.gemini\\config\\rules",
+      "mode": "watchEntries",
+      "keywords": [
+        "*"
+      ]
+    },
+    {
+      "path": "C:\\Users\\Admin\\.gemini\\config\\skills",
+      "mode": "watchEntries",
+      "keywords": [
+        "*"
+      ]
+    },
+    {
+      "path": "C:\\Users\\Admin\\.gemini\\antigravity\\brain",
+      "mode": "watchExistence"
+    }
+  ],
+  "paths": {
+    "C:\\Users\\Admin\\.gemini\\config\\mcp_config.json": "sha256:dbfa5d4f63745df96f8f679a3543d1b0da458af90bdeb8e5df9dc80b6839a1f9",
+    "C:\\Users\\Admin\\.gemini\\config\\hooks.json": "sha256:167536226e62e1f9c1033b803ce49def2d9e9a6d3022d62de9fe82285dfebcdc",
+    "C:\\Users\\Admin\\.gemini\\config\\config.json": "sha256:19f5be859321250030ac04ea99ae57a7d7e5846ad3b3a6f6b1986db53a9d3344",
+    "C:\\Users\\Admin\\.gemini\\config\\rules\\user_system_preferences.md": "sha256:b1c2f02015f009e814c7fbbd86a800da40a6ed7dfb461f3f06cc5cd664270ae7",
+    "D:\\ADD IN\\_luu-cuc-bo\\antigravity-nghien-cuu\\.agents\\hooks.json": "sha256:a0d66dd77572a0c9150d0576c5d4483004790271ccddf782f724be27bdfd506a",
+    "C:\\Users\\Admin\\.gemini\\config\\plugins": "entries:agent-skills,agent-skills.zip,antigravity-session-analytics,autocad-vn,data-agent-kit-plugin,esoteric-publishing-suite,firebase,gcp-data-toolkit,gdrive,gemini-api,google-antigravity-sdk",
+    "C:\\Users\\Admin\\.gemini\\config\\rules": "entries:user_system_preferences.md",
+    "C:\\Users\\Admin\\.gemini\\config\\skills": "entries:.datacloud_skills_manifest",
+    "C:\\Users\\Admin\\.gemini\\antigravity\\brain": "present:type=dir;mode=0666"
+  },
+  "modes": {
+    "C:\\Users\\Admin\\.gemini\\config\\mcp_config.json": "watchFull",
+    "C:\\Users\\Admin\\.gemini\\config\\hooks.json": "watchFull",
+    "C:\\Users\\Admin\\.gemini\\config\\config.json": "watchFull",
+    "C:\\Users\\Admin\\.gemini\\config\\rules\\user_system_preferences.md": "watchFull",
+    "D:\\ADD IN\\_luu-cuc-bo\\antigravity-nghien-cuu\\.agents\\hooks.json": "watchFull",
+    "C:\\Users\\Admin\\.gemini\\config\\plugins": "watchEntries",
+    "C:\\Users\\Admin\\.gemini\\config\\rules": "watchEntries",
+    "C:\\Users\\Admin\\.gemini\\config\\skills": "watchEntries",
+    "C:\\Users\\Admin\\.gemini\\antigravity\\brain": "watchExistence"
+  },
+  "servicesAvailable": true,
+  "services": []
+}

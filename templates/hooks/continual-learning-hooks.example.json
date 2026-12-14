@@ -1,0 +1,22 @@
+{
+  "anti-fabrication-core-gate": {
+    "enabled": true,
+    "Stop": [
+      {
+        "type": "command",
+        "command": "C:\\Python314\\python.exe ..\\github-trending\\anti_fabrication_gate.py --hook-stop",
+        "timeout": 15
+      }
+    ]
+  },
+  "continual-learning-4gate": {
+    "enabled": true,
+    "Stop": [
+      {
+        "type": "command",
+        "command": "node \"./tools/continual-learning/stop-gate.mjs\" --mode advisory-queue",
+        "timeout": 10
+      }
+    ]
+  }
+}

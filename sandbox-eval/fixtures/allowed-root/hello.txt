@@ -1,0 +1,3 @@
+﻿Hello from inside allowed-root
+Line 2: OK
+

@@ -1,0 +1,12 @@
+{
+  "anti-fabrication-core-gate": {
+    "enabled": true,
+    "Stop": [
+      {
+        "type": "command",
+        "command": "C:\\Python314\\python.exe ..\\github-trending\\anti_fabrication_gate.py --hook-stop",
+        "timeout": 15
+      }
+    ]
+  }
+}

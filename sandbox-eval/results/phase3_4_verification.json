@@ -1,0 +1,76 @@
+{
+  "capturedAtUtc": "2026-12-10T11:06:00.745Z",
+  "nodeVersion": "v24.22.3",
+  "platform": "win32",
+  "arch": "x64",
+  "unitTests": {
+    "exitCode": 0,
+    "durationMs": 543.42,
+    "stdout": "▶ 4-Gate Continual Learning Stop Hook\n  ✔ Pre-Gate 0: skips immediately when continuationActive=true or executionNum > 1 (3.9628ms)\n  ✔ Gate 1: blocks trigger on ERROR, USER_CANCELED, or fullyIdle=false (2.2221ms)\n  ✔ Gate 2: blocks trigger when user turns < minTurns (default 10) (4.6879ms)\n  ✔ Gate 3 & Gate 4: enforces 120-min cooldown and transcript advancement (15.0561ms)\n  ✔ advisory-queue never leaks transcript secrets into state or queue files (7.3477ms)\n  ✔ prompt-review mode returns continue with ask_question guardrail and respects continuationActive (4.1746ms)\n  ✔ CLI fails open on malformed JSON and coexists sequentially with anti-fabrication-core-gate (217.0447ms)\n✔ 4-Gate Continual Learning Stop Hook (256.035ms)\n▶ Hostguard 3-mode integrity watcher\n  ✔ watchFull detects 1-byte edit, creation, dir-collision, and never leaks file contents (9.4538ms)\n  ✔ watchExistence ignores log/subdir growth while detecting creation or deletion (3.3493ms)\n  ✔ watchBeaconEntries / watchEntries ignores unrelated files and size changes, detects matching entries (6.0753ms)\n  ✔ servicesAvailable=false yields inconclusive instead of false drift (1.4741ms)\n  ✔ parseScServiceOutput and probeWindowsServices handle mock output and failure cleanly (0.7263ms)\n  ✔ defaultAntigravityManifest only targets Antigravity paths and never touches .claude (0.4018ms)\n  ✔ CLI snapshot/compare/verify exit codes: 0 clean, 1 drift, 2 bad args (352.8517ms)\n✔ Hostguard 3-mode integrity watcher (376.0569ms)\n▶ Project Hygiene Static Checker (Pha 4)\n  ✔ locks AGENTS.md / CLAUDE.md / GEMINI.md at <= 130 lines (LF/CRLF, trailing newline) and <= 24000 bytes (26.7916ms)\n  ✔ catches unresolved placeholders outside templates/ while allowing templates/ (24.8928ms)\n  ✔ validates JSON and Antigravity hooks.json schema including coexistence with anti-fabrication-core-gate (10.7023ms)\n  ✔ blocks sensitive local files (.env, .key, .pem, settings.local.json) and denylist terms while allowing .env.example (15.3237ms)\n  ✔ validates session handoff document sections and rejects missing sections or placeholders (8.5873ms)\n  ✔ enforces full 40-char commit SHA pinning in GitHub Actions workflows (5.497ms)\n  ✔ CLI returns exit 0 on clean tree, exit 1 on violation, exit 2 on invalid args (200.3722ms)\n✔ Project Hygiene Static Checker (Pha 4) (293.622ms)\nℹ tests 21\nℹ suites 3\nℹ pass 21\nℹ fail 0\nℹ cancelled 0\nℹ skipped 0\nℹ todo 0\nℹ duration_ms 481.1684\n"
+  },
+  "staticChecks": {
+    "toolsDir": {
+      "ok": true,
+      "root": "D:\\ANTIGRAVITY\\Hạ tầng Antigravity IDE & Đa Agent trên Windows 11\\tools",
+      "filesChecked": 6,
+      "markdownFiles": 0,
+      "jsonFiles": 0,
+      "rulesChecked": [],
+      "errors": [],
+      "warnings": []
+    },
+    "templatesDir": {
+      "ok": true,
+      "root": "D:\\ANTIGRAVITY\\Hạ tầng Antigravity IDE & Đa Agent trên Windows 11\\templates",
+      "filesChecked": 4,
+      "markdownFiles": 3,
+      "jsonFiles": 1,
+      "rulesChecked": [],
+      "errors": [],
+      "warnings": []
+    },
+    "workspaceRoot": {
+      "ok": false,
+      "root": "D:\\ANTIGRAVITY\\Hạ tầng Antigravity IDE & Đa Agent trên Windows 11",
+      "filesChecked": 32,
+      "markdownFiles": 12,
+      "jsonFiles": 9,
+      "rulesChecked": [
+        {
+          "path": "Đề xuất nghiên cứu riêng - Hệ thống Quét và Kiểm toán/tai-lieu-va-ma-nguon-hien-trang/AGENTS.md",
+          "lines": 20,
+          "bytes": 4481
+        }
+      ],
+      "errors": [
+        "Đề xuất nghiên cứu riêng - Hệ thống Quét và Kiểm toán/00_PHIEU_5_DE_XUAT_NGHIEN_CUU_RIENG_2026-12-10.md: unresolved template marker or placeholder"
+      ],
+      "warnings": []
+    },
+    "existingResearchAgentsDir": {
+      "ok": true,
+      "root": "D:\\ADD IN\\_luu-cuc-bo\\antigravity-nghien-cuu\\.agents",
+      "filesChecked": 1,
+      "markdownFiles": 0,
+      "jsonFiles": 1,
+      "rulesChecked": [],
+      "errors": [],
+      "warnings": []
+    }
+  },
+  "sessionHandoffTemplate": {
+    "lines": 32,
+    "bytes": 1394,
+    "within80LineBudget": true
+  },
+  "hostguardCompare": {
+    "allUnchanged": true,
+    "statusDescription": "host_state_unchanged",
+    "servicesComparison": "unchanged",
+    "servicesVerified": true,
+    "changed": [],
+    "unchangedCount": 9,
+    "newServices": [],
+    "goneServices": []
+  }
+}

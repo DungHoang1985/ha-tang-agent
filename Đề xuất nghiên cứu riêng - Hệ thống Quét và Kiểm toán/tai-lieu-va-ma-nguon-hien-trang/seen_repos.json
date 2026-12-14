@@ -1,0 +1,480 @@
+{
+  "updated_at": "2026-12-10",
+  "repos": {
+    "wrong-nebula/forma": {
+      "analyzed_on": "2026-12-06",
+      "stars": 10596,
+      "category": "cad_bim_3d"
+    },
+    "Kai-Jungsthoefel/SOMA": {
+      "analyzed_on": "2026-12-06",
+      "stars": 600,
+      "category": "cad_bim_3d"
+    },
+    "EL4CTEO/blender-skills": {
+      "analyzed_on": "2026-12-06",
+      "stars": 4983,
+      "category": "cad_bim_3d"
+    },
+    "sherwinvishesh/clara": {
+      "analyzed_on": "2026-12-06",
+      "stars": 974,
+      "category": "project_system_mgmt"
+    },
+    "backnotprop/plannotator": {
+      "analyzed_on": "2026-12-06",
+      "stars": 16659,
+      "category": "project_system_mgmt"
+    },
+    "openai/mcpfs": {
+      "analyzed_on": "2026-12-06",
+      "stars": 2160,
+      "category": "software_architecture"
+    },
+    "RinDig/icm-architect": {
+      "analyzed_on": "2026-12-06",
+      "stars": 6555,
+      "category": "ai_harness_skills"
+    },
+    "VoltAgent/awesome-design-md": {
+      "analyzed_on": "2026-12-06",
+      "stars": 135357,
+      "category": "ai_harness_skills"
+    },
+    "cathrynlavery/diagram-design": {
+      "analyzed_on": "2026-12-06",
+      "stars": 79722,
+      "category": "ai_harness_skills"
+    },
+    "andrewyng/openworker": {
+      "analyzed_on": "2026-12-06",
+      "stars": 21042,
+      "category": "ai_harness_skills"
+    },
+    "stablyai/orca": {
+      "analyzed_on": "2026-12-06",
+      "stars": 159177,
+      "category": "multi_agent"
+    },
+    "JuneYaooo/rea-video": {
+      "analyzed_on": "2026-12-06",
+      "stars": 16568,
+      "category": "video_content_automation"
+    },
+    "zhouxiaoka/autoclip": {
+      "analyzed_on": "2026-12-06",
+      "stars": 22465,
+      "category": "video_content_automation"
+    },
+    "kajisho5/ffmpeg-skill": {
+      "analyzed_on": "2026-12-06",
+      "stars": 14607,
+      "category": "video_content_automation"
+    },
+    "datalab-to/indra": {
+      "analyzed_on": "2026-12-06",
+      "stars": 2094,
+      "category": "ocr_document_parsing"
+    },
+    "yjid/kensaku": {
+      "analyzed_on": "2026-12-06",
+      "stars": 2028,
+      "category": "ocr_document_parsing"
+    },
+    "cynicalight/NeoRead": {
+      "analyzed_on": "2026-12-06",
+      "stars": 824,
+      "category": "book_doc_translation"
+    },
+    "Niko1221/Strata": {
+      "analyzed_on": "2026-12-06",
+      "stars": 52543,
+      "category": "useful_tools"
+    },
+    "sqlpxc/airhand": {
+      "analyzed_on": "2026-12-06",
+      "stars": 2374,
+      "category": "useful_tools"
+    },
+    "Infisical/infisical": {
+      "analyzed_on": "2026-12-08",
+      "stars": 33078,
+      "category": "project_system_mgmt"
+    },
+    "mxhm11cr/WSM": {
+      "analyzed_on": "2026-12-08",
+      "stars": 5085,
+      "category": "project_system_mgmt"
+    },
+    "thesysdev/openui": {
+      "analyzed_on": "2026-12-08",
+      "stars": 20600,
+      "category": "software_architecture"
+    },
+    "MiniMax-AI/MFlashKV": {
+      "analyzed_on": "2026-12-08",
+      "stars": 1516,
+      "category": "software_architecture"
+    },
+    "magnitudedev/magnitude": {
+      "analyzed_on": "2026-12-08",
+      "stars": 11782,
+      "category": "software_architecture"
+    },
+    "obra/superpowers": {
+      "analyzed_on": "2026-12-08",
+      "stars": 334464,
+      "category": "ai_harness_skills"
+    },
+    "mocasus/unprompted": {
+      "analyzed_on": "2026-12-08",
+      "stars": 714,
+      "category": "ai_harness_skills"
+    },
+    "tt-a1i/archify": {
+      "analyzed_on": "2026-12-08",
+      "stars": 105449,
+      "category": "ai_harness_skills"
+    },
+    "elementalsouls/Claude-BugHunter": {
+      "analyzed_on": "2026-12-08",
+      "stars": 36350,
+      "category": "ai_harness_skills"
+    },
+    "pingdotgg/t3code": {
+      "analyzed_on": "2026-12-08",
+      "stars": 92419,
+      "category": "multi_agent"
+    },
+    "HKUDS/Game-Anything": {
+      "analyzed_on": "2026-12-08",
+      "stars": 2396,
+      "category": "multi_agent"
+    },
+    "sakuraoxo-clio/weiyu-vibevideo-skills": {
+      "analyzed_on": "2026-12-08",
+      "stars": 303,
+      "category": "video_content_automation"
+    },
+    "tarpetos/mimvox": {
+      "analyzed_on": "2026-12-08",
+      "stars": 1410,
+      "category": "video_content_automation"
+    },
+    "jackwener/OpenCLI": {
+      "analyzed_on": "2026-12-08",
+      "stars": 32200,
+      "category": "useful_tools"
+    },
+    "sai2fast/zword": {
+      "analyzed_on": "2026-12-08",
+      "stars": 380,
+      "category": "useful_tools"
+    },
+    "LingCore/WinShun": {
+      "analyzed_on": "2026-12-08",
+      "stars": 1543,
+      "category": "useful_tools"
+    },
+    "vercel-labs/tui": {
+      "analyzed_on": "2026-12-08",
+      "stars": 617,
+      "category": "useful_tools"
+    },
+    "weavon/weavon": {
+      "analyzed_on": "2026-12-08",
+      "stars": 883,
+      "category": "book_doc_translation"
+    },
+    "xiaomi-research/Xiaomi-OCR-0": {
+      "analyzed_on": "2026-12-08",
+      "stars": 1310,
+      "category": "ocr_document_parsing"
+    },
+    "OpenBMB/MiniCPM-OCR": {
+      "analyzed_on": "2026-12-08",
+      "stars": 1187,
+      "category": "ocr_document_parsing"
+    },
+    "wrong-nebula/sculta": {
+      "analyzed_on": "2026-12-08",
+      "stars": 12738,
+      "category": "cad_bim_3d"
+    },
+    "EL4CTEO/rust-blender-mcp": {
+      "analyzed_on": "2026-12-08",
+      "stars": 742,
+      "category": "cad_bim_3d"
+    },
+    "igorsyrbu/openboard": {
+      "analyzed_on": "2026-12-09",
+      "stars": 424,
+      "category": "project_system_mgmt"
+    },
+    "replit/datacat": {
+      "analyzed_on": "2026-12-09",
+      "stars": 721,
+      "category": "project_system_mgmt"
+    },
+    "KIvanow/sessionly": {
+      "analyzed_on": "2026-12-09",
+      "stars": 279,
+      "category": "project_system_mgmt"
+    },
+    "ChromeDevTools/chrome-devtools-mcp": {
+      "analyzed_on": "2026-12-09",
+      "stars": 62246,
+      "category": "software_architecture"
+    },
+    "anthropics/formal-math": {
+      "analyzed_on": "2026-12-09",
+      "stars": 2318,
+      "category": "software_architecture"
+    },
+    "google-deepmind/formal-papers": {
+      "analyzed_on": "2026-12-09",
+      "stars": 1405,
+      "category": "software_architecture"
+    },
+    "jesdga95/basalt": {
+      "analyzed_on": "2026-12-09",
+      "stars": 4601,
+      "category": "software_architecture"
+    },
+    "jundot/omlx": {
+      "analyzed_on": "2026-12-09",
+      "stars": 25168,
+      "category": "software_architecture"
+    },
+    "QwinkleTee/fastsh": {
+      "analyzed_on": "2026-12-09",
+      "stars": 853,
+      "category": "ai_harness_skills"
+    },
+    "google-labs-code/stitch-skills": {
+      "analyzed_on": "2026-12-09",
+      "stars": 17408,
+      "category": "ai_harness_skills"
+    },
+    "mvanhorn/last30days-skill": {
+      "analyzed_on": "2026-12-09",
+      "stars": 82409,
+      "category": "ai_harness_skills"
+    },
+    "cursor/plugins": {
+      "analyzed_on": "2026-12-09",
+      "stars": 22553,
+      "category": "ai_harness_skills"
+    },
+    "obsidianmd/obsidian-skills": {
+      "analyzed_on": "2026-12-09",
+      "stars": 57412,
+      "category": "ai_harness_skills"
+    },
+    "ruvnet/ruflo": {
+      "analyzed_on": "2026-12-09",
+      "stars": 83407,
+      "category": "multi_agent"
+    },
+    "BitterSecurity/Decepticon": {
+      "analyzed_on": "2026-12-09",
+      "stars": 9217,
+      "category": "multi_agent"
+    },
+    "nexu-io/opengame": {
+      "analyzed_on": "2026-12-09",
+      "stars": 6262,
+      "category": "multi_agent"
+    },
+    "shengshu-ai/Vidu-S3": {
+      "analyzed_on": "2026-12-09",
+      "stars": 855,
+      "category": "video_content_automation"
+    },
+    "ersinkoc/AI-Video-Factory": {
+      "analyzed_on": "2026-12-09",
+      "stars": 855,
+      "category": "video_content_automation"
+    },
+    "xikhar/pixelcore": {
+      "analyzed_on": "2026-12-09",
+      "stars": 1952,
+      "category": "video_content_automation"
+    },
+    "cyber-xiaoya/cyber-xiaoya-live": {
+      "analyzed_on": "2026-12-09",
+      "stars": 1847,
+      "category": "video_content_automation"
+    },
+    "adventists-ai/sophon-realtime": {
+      "analyzed_on": "2026-12-09",
+      "stars": 748,
+      "category": "video_content_automation"
+    },
+    "atomsprout/vphone-windows": {
+      "analyzed_on": "2026-12-09",
+      "stars": 1294,
+      "category": "useful_tools"
+    },
+    "Aditya1404Sal/wasmdroid": {
+      "analyzed_on": "2026-12-09",
+      "stars": 635,
+      "category": "useful_tools"
+    },
+    "kunkundi/crossdesk": {
+      "analyzed_on": "2026-12-09",
+      "stars": 12761,
+      "category": "useful_tools"
+    },
+    "MrTangLuyao/sniplite": {
+      "analyzed_on": "2026-12-09",
+      "stars": 827,
+      "category": "useful_tools"
+    },
+    "gary23w/f-ck_data_brokers": {
+      "analyzed_on": "2026-12-09",
+      "stars": 5058,
+      "category": "useful_tools"
+    },
+    "xevrion/gyotaku": {
+      "analyzed_on": "2026-12-09",
+      "stars": 452,
+      "category": "ocr_document_parsing"
+    },
+    "AGIHunt/blurt": {
+      "analyzed_on": "2026-12-09",
+      "stars": 527,
+      "category": "ocr_document_parsing"
+    },
+    "MMFoundation/OhMyShot": {
+      "analyzed_on": "2026-12-09",
+      "stars": 751,
+      "category": "ocr_document_parsing"
+    },
+    "ArnasDon/wacrm": {
+      "analyzed_on": "2026-12-10",
+      "stars": 4109,
+      "category": "project_system_mgmt"
+    },
+    "ferhatcore/claude-codex-project-os": {
+      "analyzed_on": "2026-12-10",
+      "stars": 131,
+      "category": "project_system_mgmt"
+    },
+    "mrnote-ai/MRNote": {
+      "analyzed_on": "2026-12-10",
+      "stars": 1187,
+      "category": "project_system_mgmt"
+    },
+    "tartini-ai/agent-traffic-analytics": {
+      "analyzed_on": "2026-12-10",
+      "stars": 248,
+      "category": "project_system_mgmt"
+    },
+    "hindsightai/hindsight": {
+      "analyzed_on": "2026-12-10",
+      "stars": 68359,
+      "category": "software_architecture"
+    },
+    "Asymptote-Labs/agent-beacon": {
+      "analyzed_on": "2026-12-10",
+      "stars": 4354,
+      "category": "software_architecture"
+    },
+    "tiann/iDroid": {
+      "analyzed_on": "2026-12-10",
+      "stars": 1483,
+      "category": "software_architecture"
+    },
+    "meta/astryx": {
+      "analyzed_on": "2026-12-10",
+      "stars": 35759,
+      "category": "software_architecture"
+    },
+    "mksglu/context-mode": {
+      "analyzed_on": "2026-12-10",
+      "stars": 35400,
+      "category": "ai_harness_skills"
+    },
+    "HKUDS/CLI-Anything": {
+      "analyzed_on": "2026-12-10",
+      "stars": 72232,
+      "category": "ai_harness_skills"
+    },
+    "anthropics/skills": {
+      "analyzed_on": "2026-12-10",
+      "stars": 206386,
+      "category": "ai_harness_skills"
+    },
+    "tradermonty/claude-trading-skills": {
+      "analyzed_on": "2026-12-10",
+      "stars": 10412,
+      "category": "ai_harness_skills"
+    },
+    "figma/mcp-server-guide": {
+      "analyzed_on": "2026-12-10",
+      "stars": 2529,
+      "category": "ai_harness_skills"
+    },
+    "langbot-app/LangBot": {
+      "analyzed_on": "2026-12-10",
+      "stars": 20619,
+      "category": "multi_agent"
+    },
+    "datawhalechina/how-agentic": {
+      "analyzed_on": "2026-12-10",
+      "stars": 1349,
+      "category": "multi_agent"
+    },
+    "JamesDimachkie/make-the-film": {
+      "analyzed_on": "2026-12-10",
+      "stars": 746,
+      "category": "video_content_automation"
+    },
+    "n4ze3m/tiny-voca": {
+      "analyzed_on": "2026-12-10",
+      "stars": 1015,
+      "category": "video_content_automation"
+    },
+    "DominikScholz/walzer": {
+      "analyzed_on": "2026-12-10",
+      "stars": 645,
+      "category": "video_content_automation"
+    },
+    "sol1560/Captae": {
+      "analyzed_on": "2026-12-10",
+      "stars": 2316,
+      "category": "video_content_automation"
+    },
+    "unslothai/unsloth": {
+      "analyzed_on": "2026-12-10",
+      "stars": 82874,
+      "category": "useful_tools"
+    },
+    "PurpleDoubleD/locally-uncensored": {
+      "analyzed_on": "2026-12-10",
+      "stars": 6338,
+      "category": "useful_tools"
+    },
+    "ethanplusai/sellbird": {
+      "analyzed_on": "2026-12-10",
+      "stars": 9807,
+      "category": "useful_tools"
+    },
+    "zephyr4123/snug": {
+      "analyzed_on": "2026-12-10",
+      "stars": 1927,
+      "category": "useful_tools"
+    },
+    "VallierDev/uu-remote-linux": {
+      "analyzed_on": "2026-12-10",
+      "stars": 1053,
+      "category": "useful_tools"
+    },
+    "QERSSD/HowToAvoidScams": {
+      "analyzed_on": "2026-12-10",
+      "stars": 551,
+      "category": "book_doc_translation"
+    }
+  }
+}

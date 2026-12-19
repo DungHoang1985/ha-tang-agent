@@ -8,14 +8,16 @@ on:
 permissions:
   contents: read
 
+# PR: hủy lượt cũ của cùng PR. main: mỗi lượt một nhóm riêng (run_id), vì GitHub vẫn hủy lượt
+# đang chờ trong cùng nhóm kể cả khi cancel-in-progress là false.
 concurrency:
-  group: ${{ github.workflow }}-${{ github.event.pull_request.number || github.ref }}
-  cancel-in-progress: true
+  group: ${{ github.workflow }}-${{ github.event.pull_request.number || github.run_id }}
+  cancel-in-progress: ${{ github.event_name == 'pull_request' }}
 
 jobs:
   kiem-thu:
-    # Windows thật: bộ công cụ chỉ nhắm Windows 11 (đường dẫn, hostguard dò dịch vụ bằng sc.exe
-    # chỉ chạy trên win32), chạy trên Linux sẽ bỏ sót các nhánh mã đó.
+    # Windows thật vì đó là hệ điều hành đích: kiểm đường dẫn Windows (backslash, ổ đĩa,
+    # pathToFileURL, CRLF, tên thư mục tiếng Việt có '&', USERPROFILE). Phép thử không gọi sc.exe thật.
     runs-on: windows-latest
     timeout-minutes: 10
     steps:
@@ -36,7 +38,9 @@ jobs:
       - name: Kiểm vệ sinh dự án
         run: node tools/project-hygiene/check.mjs --root .
 
-# KHÔNG chạy ở đây (chạy trên máy anh Dũng), không giả lập:
-# - sandbox-eval/tests/*.mjs: cần đường dẫn D:\ANTIGRAVITY\..., fastsh-windows-x86_64.exe và gói
-#   context-mode không nằm trong repo, cùng ~/.gemini/config/mcp_config.json thật của máy.
+# KHÔNG chạy ở đây (chạy cục bộ trên máy phát triển), không giả lập:
+# - sandbox-eval/tests/*.mjs: gán cứng đường dẫn D:\ANTIGRAVITY\..., cần fastsh-windows-x86_64.exe và gói
+#   context-mode không nằm trong repo; đọc cấu hình thật của máy (~/.gemini/config/mcp_config.json và
+#   hooks.json, ~/.claude/settings.json, D:\ADD IN\_luu-cuc-bo\antigravity-nghien-cuu\.agents\hooks.json,
+#   D:\ANTIGRAVITY\_infra\context-mode-data) và ghi đè sandbox-eval/results/*.json.
 # - sandbox-eval/phase3-4-refs/**/hostguard_test.go: mã tham khảo, không phải bộ kiểm thử của dự án.

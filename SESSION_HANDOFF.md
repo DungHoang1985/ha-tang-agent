@@ -34,5 +34,6 @@
 ## 6. Cập nhật 2026-12-19 — Kiểm thử tự động trên GitHub
 
 - Thêm `.github/workflows/kiem-thu.yml` (windows-latest, Node 24.22.3) và `README.md`; phiên sau xem trạng thái PR của nhánh `DungHoang1985/ci-github-kiem-thu` trước khi làm tiếp.
-- Repo đang ở chế độ **công khai** (kiểm bằng `gh repo view` ngày 19/12), khác quyết định "riêng tư" ở mục 3; cần anh Dũng xác nhận.
+- Anh Dũng quyết ngày 19/12: repo để **công khai** (thay quyết định "riêng tư" ở mục 3). Đã quét bí mật toàn bộ lịch sử trước đó (77 blob, 10 commit): không thấy bí mật thật.
+- Nếu Actions không tạo lượt chạy nào dù API báo `enabled=true`: tắt rồi bật lại Actions của repo (đã gỡ được ngày 19/12).
 - Kỹ năng nên gọi: engineering:testing-strategy, security-review.

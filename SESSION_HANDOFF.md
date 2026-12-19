@@ -30,3 +30,10 @@
 
 - **Bước tiếp theo:** Mở tab `agy` trên Orca cho `ha-tang-antigravity`, chạy lại 21/21 kiểm thử ngay trong môi trường Orca và chờ anh Dũng duyệt các PĐX (`PĐX-AGY-02`, `03`, `05`) để đưa `advisor-readonly`, `distill-lessons`, `check.mjs`, `hostguard.mjs` lên kho `D:\CLAUDE`.
 - **Rủi ro / Lưu ý môi trường:** Kiểm tra symlink fixture `sandbox-eval/fixtures/allowed-root/escape-link` khi thao tác git trên Windows; luôn dùng đường dẫn tuyệt đối khi chạy test từ thư mục khác.
+
+## 6. Cập nhật 2026-12-19 — Kiểm thử tự động trên GitHub
+
+- Thêm `.github/workflows/kiem-thu.yml` (windows-latest, Node 24.22.3) và `README.md`; phiên sau xem trạng thái PR của nhánh `DungHoang1985/ci-github-kiem-thu` trước khi làm tiếp.
+- Anh Dũng quyết ngày 19/12: repo để **công khai** (thay quyết định "riêng tư" ở mục 3). Đã quét bí mật toàn bộ lịch sử trước đó (77 blob, 10 commit): không thấy bí mật thật.
+- Nếu Actions không tạo lượt chạy nào dù API báo `enabled=true`: tắt rồi bật lại Actions của repo (đã gỡ được ngày 19/12).
+- Kỹ năng nên gọi: engineering:testing-strategy, security-review.

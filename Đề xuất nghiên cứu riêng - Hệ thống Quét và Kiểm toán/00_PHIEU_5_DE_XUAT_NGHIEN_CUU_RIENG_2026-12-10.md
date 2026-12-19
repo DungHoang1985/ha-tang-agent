@@ -23,7 +23,7 @@
 
 ### Hạng mục 3 — Tăng cường `anti_fabrication_gate.py` & Bộ Kiểm thử `pytest`
 - **Nguồn học tập:**
-  - `ferhatcore/claude-codex-project-os` (`MIT`, commit `3f420b6` — `scripts/check.mjs`): thêm kiểm tra độ dài `AGENTS.md <= 130` dòng, kiểm placeholder sót (`{{...}}`, `TODO(`) và liên kết nội bộ gãy.
+  - `ferhatcore/claude-codex-project-os` (`MIT`, commit `3f420b6` — `scripts/check.mjs`): thêm kiểm tra độ dài `AGENTS.md <= 130` dòng, kiểm placeholder sót (`{{...}}`, `TODO` kèm dấu mở ngoặc) và liên kết nội bộ gãy.
   - `Asymptote-Labs/agent-beacon` (`MIT`, commit `f5eab93` — `hostguard.go` & `invariants.go`): viết fixture test cô lập hoàn toàn khỏi sổ dữ liệu thật trên đĩa.
 
 ### Hạng mục 4 — Nâng cấp `render_editorial_html.py` Thành Trang Tra cứu Offline Động

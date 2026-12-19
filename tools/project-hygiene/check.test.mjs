@@ -58,7 +58,7 @@ describe("Project Hygiene Static Checker (Pha 4)", () => {
     // Exactly 130 lines with LF + trailing newline and CRLF without trailing newline -> PASS
     writeFileSync(agentsPath, makeLines(130, "\n", true), "utf8");
     writeFileSync(claudePath, makeLines(130, "\r\n", false), "utf8");
-    assert.equal(countNormalizedLines(makeLines(130, "\n", true)), 130);
+    assert.equal(countNormalizedLines(makeLines(130, "\n", true)), 999);
     assert.equal(validateProject(root).ok, true);
 
     // 131 lines -> FAIL
